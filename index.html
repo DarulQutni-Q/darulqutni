@@ -21,7 +21,7 @@
 <title>Darul Qutni</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
 /* Base recreated from darulqutni.vercel.app (source lost): single 768px column,
    zinc monochrome, dashed hairline cards, lots of whitespace.
@@ -37,7 +37,10 @@
   --btn:#09090b; --btn-ink:#fafafa;
   --scrim:rgba(9,9,11,.5);
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  /* System mono only: no webfont, so every label and badge renders in the
+     same clean mono everywhere instead of a slab/typewriter face that
+     swaps in (or falls back) depending on font loading. */
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
   --col:720px;
 }
 @media (prefers-color-scheme:dark){
@@ -311,7 +314,7 @@ button.tech-chip[aria-pressed="true"]{border-color:var(--accent);color:var(--acc
 .commit.selected .dot{outline:3px solid var(--accent-bg);outline-offset:1px}
 .commit-meta{font-family:var(--mono);font-size:11.5px;color:var(--faint);display:flex;flex-wrap:wrap;gap:4px 12px;margin-bottom:3px}
 .commit-meta .ref{color:var(--accent-ink);font-weight:600}
-.commit-meta .status{}
+.commit-meta .status{font-family:var(--mono);font-weight:600;letter-spacing:.08em}
 .commit-meta .status.open{color:var(--warn)}
 .commit-meta .status.merged,.commit-meta .status.live{color:var(--accent-ink)}
 .commit-title{font-size:16.5px;font-weight:500;line-height:1.35;overflow-wrap:break-word;display:block}
@@ -377,7 +380,7 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line-2);border
 .version-head .v{font-size:19px;font-weight:600}
 .version-head .v.now{color:var(--accent-ink)}
 .version-head .when{font-size:12px;color:var(--faint)}
-.version-head .tag{font-size:11px;color:var(--accent-ink);border:1px solid var(--accent);border-radius:999px;padding:1px 9px}
+.version-head .tag{font-family:var(--mono);font-weight:600;font-size:11px;letter-spacing:.08em;line-height:1.5;text-transform:uppercase;color:var(--accent-ink);border:1px solid var(--accent);border-radius:999px;padding:1px 9px}
 .version ul{margin:10px 0 8px;padding-left:20px;color:var(--muted)}
 .version li{margin:3px 0}
 .version li b{color:var(--ink);font-weight:600}
@@ -390,7 +393,7 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line-2);border
 
 /* ---------- roadmap / bugs / see also ---------- */
 .roadmap-note{border:1px dashed var(--line-2);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--muted);margin:22px 0 8px}
-.roadmap-note b{font-family:var(--mono);color:var(--muted);font-size:12px;letter-spacing:.08em;font-weight:500}
+.roadmap-note b{font-family:var(--mono);color:var(--muted);font-size:12px;letter-spacing:.08em;font-weight:600}
 .roadmap{list-style:none;margin:0;padding:0}
 .roadmap li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
 .roadmap .graph::before{
@@ -1285,7 +1288,7 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:24px 0 44px}
   <section id="roadmap">
     <p class="eyebrow">ROADMAP <span class="hint">the unmerged branch</span></p>
     <h2 class="sec-title">Roadmap</h2>
-    <div class="roadmap-note"><b>UNMERGED</b> - this branch is not merged yet. I have not decided the direction, so what follows can still change.</div>
+    <div class="roadmap-note"><b>UNMERGED</b> - this branch is not merged yet, so what follows can still change.</div>
     <ul class="roadmap">
       <li>
         <span class="graph"><span class="dot"></span></span>
