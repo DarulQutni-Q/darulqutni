@@ -136,10 +136,14 @@ section{padding:88px 0 4px;scroll-margin-top:76px}
 .hero{padding:104px 0 4px}
 .id-row{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .avatar{
-  width:128px;height:128px;border-radius:50%;flex:none;
+  width:128px;height:128px;border-radius:50%;flex:none;position:relative;overflow:hidden;
   border:1px solid var(--line);background:var(--bg-2);
   display:flex;align-items:center;justify-content:center;
   font-family:var(--mono);font-size:34px;font-weight:500;letter-spacing:-.02em;
+}
+.avatar img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;border-radius:50%;display:block;
 }
 .id-name h1{font-size:28px;font-weight:500;margin:0;letter-spacing:-.015em;display:flex;align-items:center;gap:7px}
 .id-sub{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:3px}
@@ -166,7 +170,8 @@ section{padding:88px 0 4px;scroll-margin-top:76px}
 }
 button.chip{min-height:0}
 button.chip:hover{border-color:var(--accent);color:var(--accent-ink)}
-.chip i{width:7px;height:7px;border-radius:2px;background:var(--c,var(--accent));flex:none}
+.chip img.tech-logo{width:16px;height:16px;flex:none;display:block}
+.bio .chip img.tech-logo,.learning .chip img.tech-logo{width:14px;height:14px}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:32px}
 .cta{
   display:inline-flex;align-items:center;gap:8px;border-radius:8px;
@@ -527,7 +532,7 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:24px 0 44px}
   <!-- ============ NAME / hero ============ -->
   <section class="hero" aria-label="Introduction">
     <div class="id-row">
-      <div class="avatar" aria-hidden="true">DQ</div>
+      <div class="avatar"><span aria-hidden="true">DQ</span><img src="https://github.com/DarulQutni-Q.png" alt="Darul Qutni" width="256" height="256" onerror="this.remove()" /></div>
       <div class="id-name">
         <h1>Darul Qutni
           <svg width="21" height="21" viewBox="0 0 24 24" aria-label="verified"><path fill="#1d9bf0" d="M12 1.8 14.5 4l3.3-.3.9 3.2 3 1.4-1.2 3.1 1.2 3.1-3 1.4-.9 3.2-3.3-.3L12 21.2 9.5 19l-3.3.3-.9-3.2-3-1.4L3.5 11.6 2.3 8.5l3-1.4.9-3.2 3.3.3z"/><path fill="#fff" d="m10.6 15.6-3-3 1.4-1.4 1.6 1.6 4.4-4.4 1.4 1.4z"/></svg>
@@ -546,13 +551,13 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:24px 0 44px}
 
 
     <p class="bio">Semester 3, Informatics, UNIMAL. Coursework runs on
-      <button class="chip" type="button" data-tech="laravel" style="--c:#ff2d20"><i></i>Laravel</button>
+      <button class="chip" type="button" data-tech="laravel" style="--c:#ff2d20"><img class="tech-logo" src="https://cdn.simpleicons.org/laravel/ff2d20" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Laravel</button>
       and
-      <button class="chip" type="button" data-tech="flutter" style="--c:#02569b"><i></i>Flutter</button>.
+      <button class="chip" type="button" data-tech="flutter" style="--c:#02569b"><img class="tech-logo" src="https://cdn.simpleicons.org/flutter/13b9fd" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Flutter</button>.
       Outside class I send PRs to open source repos, I am learning
-      <button class="chip" type="button" data-tech="rust" style="--c:#dea584"><i></i>Rust</button>,
+      <button class="chip" type="button" data-tech="rust" style="--c:#dea584"><img class="tech-logo" src="https://cdn.simpleicons.org/rust/d34516" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Rust</button>,
       and my laptop runs
-      <button class="chip" type="button" data-tech="linux" style="--c:#f5c518"><i></i>Linux</button>
+      <button class="chip" type="button" data-tech="linux" style="--c:#f5c518"><img class="tech-logo" src="https://cdn.simpleicons.org/linux/f5c518" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Linux</button>
       every day. Friends call me Daerul.</p>
 
     <div class="cta-row">
@@ -582,16 +587,16 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:24px 0 44px}
     <div class="learning">
       <h3>LEARNING, NOT CLAIMED YET</h3>
       <div class="row">
-        <span class="chip" style="--c:#00add8"><i></i>Go</span>
-        <span class="chip" style="--c:#326ce5"><i></i>Kubernetes</span>
-        <span class="chip" style="--c:#7b42bc"><i></i>Terraform</span>
-        <span class="chip" style="--c:#ee0000"><i></i>Ansible</span>
-        <span class="chip" style="--c:#0f1689"><i></i>Helm</span>
-        <span class="chip" style="--c:#e6522c"><i></i>Prometheus</span>
-        <span class="chip" style="--c:#f46800"><i></i>Grafana</span>
-        <span class="chip" style="--c:#009639"><i></i>Nginx</span>
-        <span class="chip" style="--c:#2088ff"><i></i>GitHub Actions</span>
-        <span class="chip" style="--c:#ed8b00"><i></i>Java</span>
+        <span class="chip" style="--c:#00add8"><img class="tech-logo" src="https://cdn.simpleicons.org/go/00add8" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Go</span>
+        <span class="chip" style="--c:#326ce5"><img class="tech-logo" src="https://cdn.simpleicons.org/kubernetes/326ce5" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Kubernetes</span>
+        <span class="chip" style="--c:#7b42bc"><img class="tech-logo" src="https://cdn.simpleicons.org/terraform/844fba" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Terraform</span>
+        <span class="chip" style="--c:#ee0000"><img class="tech-logo" src="https://cdn.simpleicons.org/ansible/ee0000" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Ansible</span>
+        <span class="chip" style="--c:#0f1689"><img class="tech-logo" src="https://cdn.simpleicons.org/helm/6b7fd7" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Helm</span>
+        <span class="chip" style="--c:#e6522c"><img class="tech-logo" src="https://cdn.simpleicons.org/prometheus/e6522c" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Prometheus</span>
+        <span class="chip" style="--c:#f46800"><img class="tech-logo" src="https://cdn.simpleicons.org/grafana/f46800" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Grafana</span>
+        <span class="chip" style="--c:#009639"><img class="tech-logo" src="https://cdn.simpleicons.org/nginx/009639" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Nginx</span>
+        <span class="chip" style="--c:#2088ff"><img class="tech-logo" src="https://cdn.simpleicons.org/githubactions/2088ff" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />GitHub Actions</span>
+        <span class="chip" style="--c:#ed8b00"><img class="tech-logo" src="https://cdn.simpleicons.org/openjdk/ed8b00" alt="" aria-hidden="true" width="16" height="16" loading="lazy" />Java</span>
       </div>
     </div>
 
@@ -1384,13 +1389,14 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:24px 0 44px}
   });
 
   /* ---- technologies: build marquee rows from one list ---- */
+  /* [name, brand color, history flag, Simple Icons slug] */
   var techs = [
-    ["Laravel","#ff2d20","laravel"],["PHP","#777bb4",null],["Flutter / Dart","#02569b","flutter"],
-    ["Rust","#dea584","rust"],["TypeScript","#3178c6",null],["JavaScript","#f7df1e",null],
-    ["Python","#3776ab",null],["MySQL","#4479a1",null],["PostgreSQL","#4169e1",null],
-    ["Docker","#2496ed",null],["Linux","#f5c518","linux"],["Git","#f05032","oss"],
-    ["GitHub","#6e5494","oss"],["Bash","#4eaa25",null],["Node.js","#339933",null],
-    ["React","#61dafb",null],["Tailwind CSS","#06b6d4",null],["FastAPI","#009688",null]
+    ["Laravel","ff2d20","laravel","laravel"],["PHP","777bb4",null,"php"],["Flutter / Dart","13b9fd","flutter","flutter"],
+    ["Rust","d34516","rust","rust"],["TypeScript","3178c6",null,"typescript"],["JavaScript","f7df1e",null,"javascript"],
+    ["Python","4b8bbe",null,"python"],["MySQL","4479a1",null,"mysql"],["PostgreSQL","4169e1",null,"postgresql"],
+    ["Docker","2496ed",null,"docker"],["Linux","f5c518","linux","linux"],["Git","f05032","oss","git"],
+    ["GitHub","8250df","oss","github"],["Bash","4eaa25",null,"gnubash"],["Node.js","5fa04e",null,"nodedotjs"],
+    ["React","149eca",null,"react"],["Tailwind CSS","06b6d4",null,"tailwindcss"],["FastAPI","009688",null,"fastapi"]
   ];
   var rows = [[],[],[]];
   techs.forEach(function(t,i){ rows[i % 3].push(t); });
@@ -1413,9 +1419,15 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:24px 0 44px}
           }
           el.className = "chip tech-chip" + (dup ? " dup" : "");
           if (dup) el.setAttribute("aria-hidden","true");
-          el.style.setProperty("--c", t[1]);
-          var dot = document.createElement("i");
-          el.appendChild(dot);
+          var logo = document.createElement("img");
+          logo.className = "tech-logo";
+          logo.src = "https://cdn.simpleicons.org/" + t[3] + "/" + t[1];
+          logo.alt = "";
+          logo.setAttribute("aria-hidden","true");
+          logo.width = 16;
+          logo.height = 16;
+          logo.loading = "lazy";
+          el.appendChild(logo);
           el.appendChild(document.createTextNode(t[0]));
           track.appendChild(el);
         });
