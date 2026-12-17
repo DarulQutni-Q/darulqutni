@@ -1,0 +1,15 @@
+# Darul Qutni
+
+> Information Systems student at Universitas Malikussaleh (UNIMAL), Lhokseumawe, Aceh, Indonesia. Open-source contributor learning infrastructure and DevOps.
+
+## About
+- GitHub: https://github.com/DarulQutni-Q
+- Portfolio: https://darulqutni.is-a.dev/
+- Instagram: https://instagram.com/_qutni
+- LinkedIn: https://linkedin.com/in/darulqutni
+
+## Open-source contributions
+Merged pull requests include webadderallorg/Recordly#1408, python-semver/python-semver#540 (shipped in release 3.2.2), noctalia-dev/noctalia, gnoviawan/troupe, and andypratama3/office-skripsi. Full git history with links is on the portfolio homepage.
+
+## Projects
+CargoTrace (Laravel shipment tracking), GardenMart (Flutter grocery apps), Noctalia GitHub Contributions widget, SuaraHukum.
