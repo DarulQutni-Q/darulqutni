@@ -745,7 +745,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
     </div>
 
     <div class="log-tools">
-      <span class="cmdline" id="log-count">10 highlights · 26 commits total</span>
+      <span class="cmdline" id="log-count">8 highlights · 30 commits total</span>
       <button class="reset-btn" id="history-reset" type="button" hidden>reset filter · show all 26</button>
       <label class="search-wrap">
         <span aria-hidden="true">/</span>
@@ -762,6 +762,70 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
     <div class="commit-list" id="commit-list">
       <svg class="graph-svg" id="graph-svg" aria-hidden="true" focusable="false"></svg>
 
+      <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" data-highlight id="c-opencode">
+        <button class="commit-head" type="button" aria-expanded="false">
+          <span class="graph"><span class="dot"></span></span>
+          <span>
+            <span class="commit-meta"><span class="ref">#72292</span><span>oss</span><span>18 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-title">fix(acp): report usage when a turn fails</span>
+            <span class="commit-sub">anomalyco/opencode#72292. Usage was lost when an ACP turn failed.</span>
+            <span class="commit-tags"><span data-tag="oss">--oss</span></span>
+          </span>
+        </button>
+        <div class="commit-detail">
+          <p>When an ACP turn failed, token usage never got reported. The fix covers the Rust ACP side and its TypeScript twin, with a failing-first wire test.</p>
+          <div class="diff"><div class="add">+ usage reported on failed turns</div><div class="add">+ cargo and bun tests green</div><div class="ctx">  status: open, waiting on maintainer review</div></div>
+          <p class="links"><a href="https://github.com/anomalyco/opencode/pull/72292" target="_blank" rel="noopener">github.com/anomalyco/opencode/pull/72292</a></p>
+        </div>
+      </article>
+      <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" data-highlight id="c-elastic">
+        <button class="commit-head" type="button" aria-expanded="false">
+          <span class="graph"><span class="dot"></span></span>
+          <span>
+            <span class="commit-meta"><span class="ref">#170833</span><span>oss</span><span>17 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-title">Implement mutateInstance in ItemUsageTests</span>
+            <span class="commit-sub">elastic/elasticsearch#170833. A slice of the mutateInstance test migration.</span>
+            <span class="commit-tags"><span data-tag="oss">--oss</span></span>
+          </span>
+        </button>
+        <div class="commit-detail">
+          <p>Implemented mutateInstance for ItemUsageTests as one slice of the larger test migration. Elastic CLA signed, checks green on the CLA side.</p>
+          <div class="diff"><div class="add">+ mutateInstance implemented</div><div class="add">+ CLA signed and passing</div><div class="ctx">  status: open, waiting on maintainer review</div></div>
+          <p class="links"><a href="https://github.com/elastic/elasticsearch/pull/170833" target="_blank" rel="noopener">github.com/elastic/elasticsearch/pull/170833</a></p>
+        </div>
+      </article>
+      <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" data-highlight id="c-larastan">
+        <button class="commit-head" type="button" aria-expanded="false">
+          <span class="graph"><span class="dot"></span></span>
+          <span>
+            <span class="commit-meta"><span class="ref">#2688</span><span>oss</span><span>16 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-title">fix: check model properties in chunkById family</span>
+            <span class="commit-sub">larastan/larastan#2688. Model properties were not checked inside chunkById callbacks.</span>
+            <span class="commit-tags"><span data-tag="oss">--oss</span></span>
+          </span>
+        </button>
+        <div class="commit-detail">
+          <p>Larastan skipped model property checks inside the chunkById family of callbacks. The fix wires those checks back in with expected-error tests.</p>
+          <div class="diff"><div class="add">+ chunkById callbacks checked</div><div class="add">+ expected-error tests added</div><div class="ctx">  status: open, waiting on maintainer review</div></div>
+          <p class="links"><a href="https://github.com/larastan/larastan/pull/2688" target="_blank" rel="noopener">github.com/larastan/larastan/pull/2688</a></p>
+        </div>
+      </article>
+      <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" id="c-troupe2955">
+        <button class="commit-head" type="button" aria-expanded="false">
+          <span class="graph"><span class="dot"></span></span>
+          <span>
+            <span class="commit-meta"><span class="ref">#2955</span><span>oss</span><span>16 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-title">fix(ci): root-relative .termul ignore for biome</span>
+            <span class="commit-sub">gnoviawan/troupe#2955. Biome skipped files in sub-agent worktrees.</span>
+            <span class="commit-tags"><span data-tag="oss">--oss</span></span>
+          </span>
+        </button>
+        <div class="commit-detail">
+          <p>The .termul ignore patterns were not root-relative, so biome silently skipped files in sub-agent worktrees. Maintainer marked it ready for review.</p>
+          <div class="diff"><div class="add">+ biome runs in worktrees</div><div class="add">+ CI clean</div><div class="ctx">  status: open, waiting on maintainer review</div></div>
+          <p class="links"><a href="https://github.com/gnoviawan/troupe/pull/2955" target="_blank" rel="noopener">github.com/gnoviawan/troupe/pull/2955</a></p>
+        </div>
+      </article>
       <article class="commit" data-branch="oss" data-tags="rust oss" data-open style="--lane:2" data-highlight id="c-git-cliff">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
@@ -805,7 +869,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
 
-      <article class="commit" data-branch="projects" data-tags="laravel php" style="--lane:1" data-highlight id="c-cargotrace">
+      <article class="commit" data-branch="projects" data-tags="laravel php" style="--lane:1" id="c-cargotrace">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
@@ -826,7 +890,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
 
-      <article class="commit" data-branch="projects" data-tags="flutter" style="--lane:1" data-highlight id="c-gardenmart">
+      <article class="commit" data-branch="projects" data-tags="flutter" style="--lane:1" id="c-gardenmart">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
@@ -847,7 +911,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
 
-      <article class="commit" data-branch="linux" data-tags="linux oss typescript" style="--lane:3" data-highlight id="c-widget">
+      <article class="commit" data-branch="linux" data-tags="linux oss typescript" style="--lane:3" id="c-widget">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
@@ -1179,7 +1243,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
 
-      <article class="commit" data-branch="linux" data-tags="linux" style="--lane:3" data-highlight id="c-dotfiles">
+      <article class="commit" data-branch="linux" data-tags="linux" style="--lane:3" id="c-dotfiles">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
@@ -1218,7 +1282,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
 
-      <article class="commit" data-branch="main" data-tags="" style="--lane:0" data-highlight id="c-semester3">
+      <article class="commit" data-branch="main" data-tags="" style="--lane:0" id="c-semester3">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
