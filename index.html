@@ -1322,6 +1322,19 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <article class="blog">
         <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
         <div>
+          <h3><a href="/blog/fixing-stale-styles-in-noctalia/">Fixing Stale Styles in Noctalia Plugin Panels</a></h3>
+          <p>A removed panel section left its styling on the next one. Resetting dropped props fixed the leak. Merged 20 Nov 2026.</p>
+          <div class="tags"><span>Linux</span><span>Open Source</span></div>
+          <details>
+            <summary>read the notes</summary>
+            <p>The reconciler reuses nodes, and applyProps only set the styles that were present. Dropped props now reset to the ui defaults, like the tooltip already did.</p>
+          </details>
+        </div>
+      </article>
+
+      <article class="blog">
+        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
+        <div>
           <h3><a href="/blog/fixing-recordly-capture-on-niri/">Fixing Recordly Screen Capture on niri</a></h3>
           <p>Recordly failed to capture on niri, my daily compositor. The buffer formats did not overlap. Merged 12 Dec 2026.</p>
           <div class="tags"><span>Linux</span><span>Open Source</span></div>
