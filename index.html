@@ -1323,6 +1323,30 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <article class="blog">
         <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
         <div>
+          <h3><a href="/blog/relaunching-artcraft-launcher-when-wayland-is-not-ready/">Relaunching the ArtCraft Launcher When Wayland Is Not Ready</a></h3>
+          <p>Session restore started the launcher before the compositor was ready and it exited. Now it waits and tries again. Merged 29 Nov 2026.</p>
+          <div class="tags"><span>Linux</span><span>Open Source</span></div>
+          <details>
+            <summary>read the notes</summary>
+            <p>The retry is a fresh process, not a second attempt in the same one. winit only allows one event loop per process.</p>
+          </details>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
+        <div>
+          <h3><a href="/blog/merging-signed-zeros-in-featrs-mostfrequent/">Merging Signed Zeros in featrs MostFrequent Imputation</a></h3>
+          <p>-0.0 and +0.0 counted as two different values. Canonicalizing the counting key fixed it. Merged 7 Dec 2026.</p>
+          <div class="tags"><span>Rust</span><span>Open Source</span></div>
+          <details>
+            <summary>read the notes</summary>
+            <p>The imputer counted by raw float bits, so the two zeros landed in separate buckets.</p>
+          </details>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
+        <div>
           <h3><a href="/blog/checking-model-properties-in-larastan-chunkbyid/">Checking Model Properties in Larastan's chunkById Family</a></h3>
           <p>Larastan checked column names in value() and pluck() but not chunkById. Now the whole family is checked. Merged 18 Dec 2026.</p>
           <div class="tags"><span>PHP</span><span>Open Source</span></div>
