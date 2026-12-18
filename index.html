@@ -1323,6 +1323,18 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <article class="blog">
         <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
         <div>
+          <h3><a href="/blog/keeping-relative-paths-relative-in-troupe/">Keeping Relative Paths Relative in Troupe</a></h3>
+          <p>Normalizing ./x returned /x, a workspace path silently rooted. One condition, fixed in both implementations. Merged 26 Nov 2026.</p>
+          <div class="tags"><span>Open Source</span></div>
+          <details>
+            <summary>read the notes</summary>
+            <p>An empty root passed the does-not-end-with-slash check, so a slash got prepended. The Rust port had the same condition.</p>
+          </details>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
+        <div>
           <h3><a href="/blog/relaunching-artcraft-launcher-when-wayland-is-not-ready/">Relaunching the ArtCraft Launcher When Wayland Is Not Ready</a></h3>
           <p>Session restore started the launcher before the compositor was ready and it exited. Now it waits and tries again. Merged 29 Nov 2026.</p>
           <div class="tags"><span>Linux</span><span>Open Source</span></div>
