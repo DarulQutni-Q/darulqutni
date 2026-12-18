@@ -13,3 +13,7 @@ Merged pull requests include webadderallorg/Recordly#1408, python-semver/python-
 
 ## Projects
 CargoTrace (Laravel shipment tracking), GardenMart (Flutter grocery apps), Noctalia GitHub Contributions widget, SuaraHukum.
+
+## Writing
+- [Why I Run Linux Everywhere](https://darulqutni.me/blog/why-i-run-linux-everywhere/): Darul Qutni on running CachyOS, niri and Noctalia daily, and fixing upstream what breaks.
+- [Notes on CI/CD Pipelines](https://darulqutni.me/blog/notes-on-cicd-pipelines/): Darul Qutni's CI/CD notes from the pull request sender side: small PRs, local tests, readable checks.
