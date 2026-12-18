@@ -9,12 +9,13 @@
 - LinkedIn: https://linkedin.com/in/darulqutni
 
 ## Open-source contributions
-Merged pull requests include webadderallorg/Recordly#1408, python-semver/python-semver#540 (shipped in release 3.2.2), noctalia-dev/noctalia#5353, gnoviawan/troupe, and andypratama3/office-skripsi. Full git history with links is on the portfolio homepage.
+Merged pull requests include larastan/larastan#2688, webadderallorg/Recordly#1408, python-semver/python-semver#540 (shipped in release 3.2.2), noctalia-dev/noctalia#5353, gnoviawan/troupe, and andypratama3/office-skripsi. Full git history with links is on the portfolio homepage.
 
 ## Projects
 CargoTrace (Laravel shipment tracking), GardenMart (Flutter grocery apps), Noctalia GitHub Contributions widget, SuaraHukum.
 
 ## Writing
+- [Checking Model Properties in Larastan's chunkById Family](https://darulqutni.me/blog/checking-model-properties-in-larastan-chunkbyid/): Darul Qutni on making Larastan check column names in chunkById and friends in PR #2688, merged 18 December 2026.
 - [Fixing Stale Styles in Noctalia Plugin Panels](https://darulqutni.me/blog/fixing-stale-styles-in-noctalia/): Darul Qutni on fixing stale style props leaking between Noctalia plugin panel sections in PR #5353, merged 20 November 2026.
 - [Fixing Recordly Screen Capture on niri](https://darulqutni.me/blog/fixing-recordly-capture-on-niri/): Darul Qutni on fixing Recordly portal capture on niri in PR #1408, merged 12 December 2026.
 - [Dropping Python 3.10 from python-semver](https://darulqutni.me/blog/dropping-python-310-from-python-semver/): Darul Qutni on removing end-of-life Python 3.10 from python-semver in PR #540, shipped in release 3.2.2.

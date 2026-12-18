@@ -802,7 +802,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">#2688</span><span>oss</span><span>16 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-meta"><span class="ref">#2688</span><span>oss</span><span>16 Dec 2026</span><span class="status merged">MERGED</span></span>
             <span class="commit-title">fix: check model properties in chunkById family</span>
             <span class="commit-sub">larastan/larastan#2688. Model properties were not checked inside chunkById callbacks.</span>
             <span class="commit-tags"><span data-tag="oss">--oss</span></span>
@@ -1319,6 +1319,18 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
           </div>
 
     <div class="blog-list">
+      <article class="blog">
+        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
+        <div>
+          <h3><a href="/blog/checking-model-properties-in-larastan-chunkbyid/">Checking Model Properties in Larastan's chunkById Family</a></h3>
+          <p>Larastan checked column names in value() and pluck() but not chunkById. Now the whole family is checked. Merged 18 Dec 2026.</p>
+          <div class="tags"><span>PHP</span><span>Open Source</span></div>
+          <details>
+            <summary>read the notes</summary>
+            <p>The column argument was a plain string in the stubs, and two methods were missing from them entirely. CI was the first real test run, no PHP on my machine.</p>
+          </details>
+        </div>
+      </article>
       <article class="blog">
         <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
         <div>
