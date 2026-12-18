@@ -28,6 +28,7 @@
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
 <title>Darul Qutni — Information Systems Student, OSS Contributor</title>
+<style>@font-face{font-family:'Inter Fallback';src:local('Arial');size-adjust:107.64%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}@font-face{font-family:'JetBrains Mono Fallback';src:local('Courier New');size-adjust:100%;ascent-override:102%;descent-override:30%;line-gap-override:0%}</style>
 <link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/inter-400.woff2') format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/inter-500.woff2') format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/inter-600.woff2') format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/inter-700.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/jetbrains-mono-400.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/jetbrains-mono-500.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/jetbrains-mono-600.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/jetbrains-mono-700.woff2') format('woff2')}</style>
@@ -45,13 +46,13 @@
   --blue:#1d9bf0;
   --btn:#09090b; --btn-ink:#fafafa;
   --scrim:rgba(9,9,11,.5);
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
   /* One mono for the whole page. JetBrains Mono loads as a webfont so
      DETAILS, badges, eyebrows and flags are the identical face on every
      OS. Do not add slab fallbacks (Liberation Mono / Courier): on Linux
      the old stack fell through to Liberation Mono, a Courier clone, and
      every mono label rendered like a typewriter next to the clean sans. */
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Cascadia Code","Noto Sans Mono","DejaVu Sans Mono",monospace;
+  --mono:"JetBrains Mono","JetBrains Mono Fallback",ui-monospace,SFMono-Regular,Menlo,Consolas,"Cascadia Code","Noto Sans Mono","DejaVu Sans Mono",monospace;
   --col:720px;
 }
 @media (prefers-color-scheme:dark){
