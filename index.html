@@ -1323,60 +1323,12 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <article class="blog">
         <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
         <div>
-          <h3><a href="/blog/keeping-relative-paths-relative-in-troupe/">Keeping Relative Paths Relative in Troupe</a></h3>
-          <p>Normalizing ./x returned /x, a workspace path silently rooted. One condition, fixed in both implementations. Merged 26 Nov 2026.</p>
-          <div class="tags"><span>Open Source</span></div>
-          <details>
-            <summary>read the notes</summary>
-            <p>An empty root passed the does-not-end-with-slash check, so a slash got prepended. The Rust port had the same condition.</p>
-          </details>
-        </div>
-      </article>
-      <article class="blog">
-        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
-        <div>
-          <h3><a href="/blog/relaunching-artcraft-launcher-when-wayland-is-not-ready/">Relaunching the ArtCraft Launcher When Wayland Is Not Ready</a></h3>
-          <p>Session restore started the launcher before the compositor was ready and it exited. Now it waits and tries again. Merged 29 Nov 2026.</p>
-          <div class="tags"><span>Linux</span><span>Open Source</span></div>
-          <details>
-            <summary>read the notes</summary>
-            <p>The retry is a fresh process, not a second attempt in the same one. winit only allows one event loop per process.</p>
-          </details>
-        </div>
-      </article>
-      <article class="blog">
-        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
-        <div>
-          <h3><a href="/blog/merging-signed-zeros-in-featrs-mostfrequent/">Merging Signed Zeros in featrs MostFrequent Imputation</a></h3>
-          <p>-0.0 and +0.0 counted as two different values. Canonicalizing the counting key fixed it. Merged 7 Dec 2026.</p>
-          <div class="tags"><span>Rust</span><span>Open Source</span></div>
-          <details>
-            <summary>read the notes</summary>
-            <p>The imputer counted by raw float bits, so the two zeros landed in separate buckets.</p>
-          </details>
-        </div>
-      </article>
-      <article class="blog">
-        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
-        <div>
           <h3><a href="/blog/checking-model-properties-in-larastan-chunkbyid/">Checking Model Properties in Larastan's chunkById Family</a></h3>
           <p>Larastan checked column names in value() and pluck() but not chunkById. Now the whole family is checked. Merged 18 Dec 2026.</p>
           <div class="tags"><span>PHP</span><span>Open Source</span></div>
           <details>
             <summary>read the notes</summary>
             <p>The column argument was a plain string in the stubs, and two methods were missing from them entirely. CI was the first real test run, no PHP on my machine.</p>
-          </details>
-        </div>
-      </article>
-      <article class="blog">
-        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
-        <div>
-          <h3><a href="/blog/fixing-stale-styles-in-noctalia/">Fixing Stale Styles in Noctalia Plugin Panels</a></h3>
-          <p>A removed panel section left its styling on the next one. Resetting dropped props fixed the leak. Merged 20 Nov 2026.</p>
-          <div class="tags"><span>Linux</span><span>Open Source</span></div>
-          <details>
-            <summary>read the notes</summary>
-            <p>The reconciler reuses nodes, and applyProps only set the styles that were present. Dropped props now reset to the ui defaults, like the tooltip already did.</p>
           </details>
         </div>
       </article>
@@ -1390,19 +1342,6 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
           <details>
             <summary>read the notes</summary>
             <p>The helper only offered SHM formats, niri only offers DMA-BUF with modifiers. Offering both, with the linear modifier, fixed capture.</p>
-          </details>
-        </div>
-      </article>
-
-      <article class="blog">
-        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
-        <div>
-          <h3><a href="/blog/dropping-python-310-from-python-semver/">Dropping Python 3.10 from python-semver</a></h3>
-          <p>Removing an end-of-life Python version from python-semver. Merged, then shipped in release 3.2.2.</p>
-          <div class="tags"><span>Python</span><span>Open Source</span></div>
-          <details>
-            <summary>read the notes</summary>
-            <p>One version hides in the CI matrix, tox, pyproject.toml, and the lockfile. The deletion was the easy part; proving it was safe to merge took longer.</p>
           </details>
         </div>
       </article>
