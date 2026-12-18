@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dropping Python 3.10 from python-semver — Darul Qutni</title>
+<meta name="description" content="Darul Qutni on removing end-of-life Python 3.10 from python-semver in PR #540, merged and shipped in release 3.2.2.">
+<link rel="canonical" href="https://darulqutni.me/blog/dropping-python-310-from-python-semver/">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dropping Python 3.10 from python-semver — Darul Qutni">
+<meta property="og:description" content="Darul Qutni on removing end-of-life Python 3.10 from python-semver in PR #540, merged and shipped in release 3.2.2.">
+<meta property="og:url" content="https://darulqutni.me/blog/dropping-python-310-from-python-semver/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Dropping Python 3.10 from python-semver","description":"Darul Qutni on removing end-of-life Python 3.10 from python-semver in PR #540, merged and shipped in release 3.2.2.","datePublished":"2026-12-18","author":{"@type":"Person","name":"Darul Qutni","url":"https://darulqutni.me/"},"mainEntityOfPage":"https://darulqutni.me/blog/dropping-python-310-from-python-semver/"}
+</script>
+<style>
+body{margin:0;background:#09090b;color:#e4e4e7;font:17px/1.7 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+a{color:#fafafa} h1{line-height:1.2} .meta{color:#a1a1aa;font-size:14px}
+</style>
+</head>
+<body><main>
+<p class="meta"><a href="/">Darul Qutni</a> · 2026-12-18</p>
+<h1>Dropping Python 3.10 from python-semver</h1>
+<p>Python 3.10 reached end-of-life on 4 October 2026, and python-semver still listed it as supported. My pull request, <a href="https://github.com/python-semver/python-semver/pull/540">python-semver/python-semver#540</a>, removed it. It merged on 7 December and shipped in <a href="https://github.com/python-semver/python-semver/releases/tag/3.2.2">release 3.2.2</a> on 16 December, listed first in the release notes.</p>
+<p>Dropping a Python version sounds like deleting one line. It is not. The version hides in the CI matrix, the checks job setup, the tox environments, <code>requires-python</code> and the trove classifier in <code>pyproject.toml</code>, and the lockfile, where cp310 wheels and 3.10-only markers linger until it is regenerated. Miss one spot and the project claims support it no longer tests, or tests a version it claims to have dropped.</p>
+<p>Verification mattered more than the deletion. <code>tox -e py312</code> passed 668 tests with 1 skipped, and the lockfile check passed. The ruff checks environment failed with 159 errors, but identically on the clean tree, because it installs an unpinned ruff while the project pins an older one. Writing that down in the pull request, with the reason, saved the maintainer from having to guess whether my change broke it.</p>
+<p>That is the part I keep relearning in open source: a small, boring change still needs proof, and a pre-existing failure still needs an honest note. The change itself took an afternoon. Knowing it was safe to merge took the rest.</p>
+<p>More notes: <a href="/blog/notes-on-cicd-pipelines/">Notes on CI/CD Pipelines</a>, on the checks side of pull requests like this one, and <a href="/blog/why-i-run-linux-everywhere/">Why I Run Linux Everywhere</a>.</p>
+<p class="meta">Written by Darul Qutni, Information Systems student at Universitas Malikussaleh (UNIMAL) and open-source contributor learning infrastructure and DevOps. <a href="/">Back to the portfolio</a>.</p>
+</main></body></html>

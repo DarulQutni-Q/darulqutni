@@ -15,5 +15,6 @@ Merged pull requests include webadderallorg/Recordly#1408, python-semver/python-
 CargoTrace (Laravel shipment tracking), GardenMart (Flutter grocery apps), Noctalia GitHub Contributions widget, SuaraHukum.
 
 ## Writing
+- [Dropping Python 3.10 from python-semver](https://darulqutni.me/blog/dropping-python-310-from-python-semver/): Darul Qutni on removing end-of-life Python 3.10 from python-semver in PR #540, shipped in release 3.2.2.
 - [Why I Run Linux Everywhere](https://darulqutni.me/blog/why-i-run-linux-everywhere/): Darul Qutni on running CachyOS, niri and Noctalia daily, and fixing upstream what breaks.
 - [Notes on CI/CD Pipelines](https://darulqutni.me/blog/notes-on-cicd-pipelines/): Darul Qutni's CI/CD notes from the pull request sender side: small PRs, local tests, readable checks.
