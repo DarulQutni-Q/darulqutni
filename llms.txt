@@ -10,6 +10,7 @@ Darul Qutni is in semester 3 of the Information Systems program at UNIMAL. His w
 
 ## Writing
 
+- [Merging Signed Zeros in featrs MostFrequent Imputation](https://darulqutni.me/blog/merging-signed-zeros-in-featrs-mostfrequent/): Making featrs MostFrequent imputation count -0.0 and +0.0 as one value in featrs/featrs#441, merged 7 December 2026.
 - [Checking Model Properties in Larastan's chunkById Family](https://darulqutni.me/blog/checking-model-properties-in-larastan-chunkbyid/): Making Larastan check column names in chunkById and friends in larastan/larastan#2688, merged 18 December 2026.
 - [Fixing Recordly Screen Capture on niri](https://darulqutni.me/blog/fixing-recordly-capture-on-niri/): Fixing Recordly portal capture on the niri compositor in webadderallorg/Recordly#1408, merged 12 December 2026.
 - [Dropping Python 3.10 from python-semver](https://darulqutni.me/blog/dropping-python-310-from-python-semver/): Removing end-of-life Python 3.10 from python-semver in python-semver/python-semver#540, shipped in release 3.2.2.
@@ -19,6 +20,7 @@ Darul Qutni is in semester 3 of the Information Systems program at UNIMAL. His w
 
 ## Open-source contributions
 
+- [featrs/featrs#441](https://github.com/featrs/featrs/pull/441): Merged signed zeros in featrs MostFrequent imputation counts, merged December 2026.
 - [larastan/larastan#2688](https://github.com/larastan/larastan/pull/2688): Model-property checks for the chunkById family in Larastan, merged December 2026.
 - [webadderallorg/Recordly#1408](https://github.com/webadderallorg/Recordly/pull/1408): Screen capture fix for the niri compositor in Recordly, merged December 2026.
 - [python-semver/python-semver#540](https://github.com/python-semver/python-semver/pull/540): Dropped Python 3.10 support, shipped in python-semver release 3.2.2.
