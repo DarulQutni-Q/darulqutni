@@ -857,7 +857,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">#1408</span><span>oss</span><span>8 Dec 2026</span><span class="status open">OPEN</span></span>
+            <span class="commit-meta"><span class="ref">#1408</span><span>oss</span><span>8 Dec 2026</span><span class="status merged">MERGED</span></span>
             <span class="commit-title">fix: Wayland DMA-BUF capture on niri</span>
             <span class="commit-sub">webadderallorg/Recordly#1408. The screen recorder failed on niri, the compositor I use every day.</span>
             <span class="commit-tags"><span data-tag="oss">--oss</span><span data-tag="linux">--linux</span></span>
@@ -1319,6 +1319,19 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
           </div>
 
     <div class="blog-list">
+      <article class="blog">
+        <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
+        <div>
+          <h3><a href="/blog/fixing-recordly-capture-on-niri/">Fixing Recordly Screen Capture on niri</a></h3>
+          <p>Recordly failed to capture on niri, my daily compositor. The buffer formats did not overlap. Merged 12 Dec 2026.</p>
+          <div class="tags"><span>Linux</span><span>Open Source</span></div>
+          <details>
+            <summary>read the notes</summary>
+            <p>The helper only offered SHM formats, niri only offers DMA-BUF with modifiers. Offering both, with the linear modifier, fixed capture.</p>
+          </details>
+        </div>
+      </article>
+
       <article class="blog">
         <div class="date"><b>18</b>Dec 2026<br>2 min read</div>
         <div>
