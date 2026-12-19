@@ -622,3 +622,10 @@ html{scroll-behavior:smooth}
   .intro{display:none}
   .project:hover img,.chip:hover,.commit-head:hover,.avatar:hover,.socials a:hover{transform:none}
 }
+
+/* one voice: labels in Inter, mono only for code-ish bits */
+.foot-col h3,.commit-meta .status,.version-head .tag,.quote .who{
+  font-family:'Inter',sans-serif;font-weight:600;letter-spacing:.04em;
+}
+.foot-col h3{font-size:13px}
+.commit-meta .status{font-size:11px}
