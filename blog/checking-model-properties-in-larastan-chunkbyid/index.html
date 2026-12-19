@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checking Model Properties in Larastan's chunkById Family — Darul Qutni</title>
+<meta name="description" content="Darul Qutni on making Larastan check column names in chunkById and friends in PR #2688, merged 18 December 2026.">
+<link rel="canonical" href="https://darulqutni.me/blog/checking-model-properties-in-larastan-chunkbyid/">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Checking Model Properties in Larastan's chunkById Family — Darul Qutni">
+<meta property="og:description" content="Darul Qutni on making Larastan check column names in chunkById and friends in PR #2688, merged 18 December 2026.">
+<meta property="og:url" content="https://darulqutni.me/blog/checking-model-properties-in-larastan-chunkbyid/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Checking Model Properties in Larastan's chunkById Family","description":"Darul Qutni on making Larastan check column names in chunkById and friends in PR #2688, merged 18 December 2026.","datePublished":"2026-12-18","author":{"@type":"Person","name":"Darul Qutni","url":"https://darulqutni.me/"},"mainEntityOfPage":"https://darulqutni.me/blog/checking-model-properties-in-larastan-chunkbyid/"}
+</script>
+<style>
+body{margin:0;background:#09090b;color:#e4e4e7;font:17px/1.7 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+a{color:#fafafa} h1{line-height:1.2} .meta{color:#a1a1aa;font-size:14px}
+</style>
+</head>
+<body><main>
+<p class="meta"><a href="/">Darul Qutni</a> · 2026-12-18</p>
+<h1>Checking Model Properties in Larastan's chunkById Family</h1>
+<p>Larastan is the PHPStan extension that understands Laravel models. It already flagged a typo column name in calls like <code>value()</code> and <code>pluck()</code>, but not in the <code>chunkById</code> family: <code>chunkById</code>, <code>chunkByIdDesc</code>, <code>eachById</code>, <code>lazyById</code>, and <code>lazyByIdDesc</code>. There the column argument was a plain string, so a wrong name passed static analysis and only failed at runtime. My pull request, <a href="https://github.com/larastan/larastan/pull/2688">larastan/larastan#2688</a>, fixed that slice of issue #676 and merged on 18 December 2026.</p>
+<p>The change marks the <code>$column</code> parameter as a model property in the stubs, so Larastan checks it against the model like it does elsewhere. Two methods, <code>chunkByIdDesc</code> and <code>eachById</code>, were not declared in the Eloquent builder stubs at all, so I added them. The same change went into the BelongsToMany and HasOneOrManyThrough stubs, in both the common and versioned copies. Eight files, 101 lines added and 22 removed.</p>
+<p>One side effect is worth knowing: qualified names like <code>'users.id'</code> get flagged now. That matches how <code>where('roles.foo')</code> already behaved, so the family is consistent with the rest instead of being the quiet exception.</p>
+<p>The honest part: I could not run the tests locally, there is no PHP on my machine, so the integration expectations were written following the earlier findSole and findOr slice and CI was the first real run. It went green and merged the same week. Small slice, same pattern as the methods before it, and one less typo that survives until production.</p>
+<p>More notes: <a href="/blog/notes-on-cicd-pipelines/">Notes on CI/CD Pipelines</a>, on reading checks from the pull request sender side, and Dropping Python 3.10 from python-semver, another merged pull request where the tests did the proving.</p>
+<p class="meta">Written by Darul Qutni, Information Systems student at Universitas Malikussaleh (UNIMAL) and open-source contributor learning infrastructure and DevOps. <a href="/">Back to the portfolio</a>.</p>
+</main></body></html>
