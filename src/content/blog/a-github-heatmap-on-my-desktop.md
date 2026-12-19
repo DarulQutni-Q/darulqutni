@@ -2,11 +2,11 @@
 title: "A GitHub Heatmap on My Desktop — Darul Qutni"
 headline: "A GitHub Heatmap on My Desktop"
 description: "Darul Qutni on building a Noctalia desktop widget that shows a year of GitHub contributions, now in the community plugin store."
-datePublished: "2026-12-20"
+datePublished: "2026-11-29"
 order: 6
 sitemapOrder: 6
-day: "20"
-monthYear: "Dec 2026"
+day: "29"
+monthYear: "Nov 2026"
 read: "2 min read"
 excerpt: "Empty days are easier to ignore when you cannot see them. So I put the heatmap where I cannot miss it."
 tags: ["Linux", "Open Source"]

@@ -2,10 +2,10 @@
 title: "File Completion for docker build Flags — Darul Qutni"
 headline: "File Completion for docker build Flags"
 description: "Darul Qutni on adding shell file completion for docker build --file and --iidfile in docker/cli#7561, merged 19 December 2026."
-datePublished: "2026-12-20"
+datePublished: "2026-12-19"
 order: 4
 sitemapOrder: 4
-day: "20"
+day: "19"
 monthYear: "Dec 2026"
 read: "2 min read"
 excerpt: "docker build --file would not complete filenames in my shell. The fix was small, the repo was not. Merged 19 Dec 2026."
