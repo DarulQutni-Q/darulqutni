@@ -565,3 +565,20 @@ main section{scroll-margin-top:80px}
 .project:hover{border-color:var(--muted,#71717a)}
 .detail-btn:hover{text-decoration:underline;text-underline-offset:3px}
 .view-all:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* motion */
+html{scroll-behavior:smooth}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+.project,.blog,.cta,.chip,.commit-head{transition:border-color .18s ease,background-color .18s ease,transform .18s ease}
+.project:hover{transform:translateY(-2px)}
+.cta:hover{transform:translateY(-1px)}
+.project-dialog[open]{animation:dlg-in .22s ease}
+.project-dialog::backdrop{animation:fade-in .22s ease}
+@keyframes dlg-in{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes fade-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .project-dialog[open],.project-dialog::backdrop{animation:none}
+}
