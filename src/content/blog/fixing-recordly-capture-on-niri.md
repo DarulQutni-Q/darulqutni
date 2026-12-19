@@ -2,10 +2,10 @@
 title: "Fixing Recordly Screen Capture on niri — Darul Qutni"
 headline: "Fixing Recordly Screen Capture on niri"
 description: "Darul Qutni on fixing Recordly native portal capture on the niri Wayland compositor in PR #1408, merged 12 December 2026."
-datePublished: "2026-12-18"
+datePublished: "2026-12-13"
 order: 1
 sitemapOrder: 2
-day: "18"
+day: "13"
 monthYear: "Dec 2026"
 read: "2 min read"
 excerpt: "Recordly failed to capture on niri, my daily compositor. The buffer formats did not overlap. Merged 12 Dec 2026."
