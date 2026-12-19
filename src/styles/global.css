@@ -557,3 +557,11 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
   .page-head{padding-top:0}
   a{color:#000!important;text-decoration:none}
 }
+
+/* final polish */
+main section{scroll-margin-top:80px}
+.sec-title{letter-spacing:-.015em}
+.project,.blog{transition:border-color .15s ease}
+.project:hover{border-color:var(--muted,#71717a)}
+.detail-btn:hover{text-decoration:underline;text-underline-offset:3px}
+.view-all:hover{text-decoration:underline;text-underline-offset:3px}
