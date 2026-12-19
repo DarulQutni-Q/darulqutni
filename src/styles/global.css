@@ -675,3 +675,4 @@ section:hover .sec-title::before{opacity:1;transform:translateY(-50%) scale(1)}
 .view-all:hover{text-decoration:none}
 .commit:hover .graph .dot{transform:scale(1.35);box-shadow:0 0 0 4px color-mix(in srgb,currentColor 14%,transparent)}
 .page-foot span:last-child{display:inline-flex;gap:18px;flex-wrap:wrap}
+.prose a,.blog-body a,article a{text-decoration:underline;text-underline-offset:3px}
