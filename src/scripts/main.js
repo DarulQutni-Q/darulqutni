@@ -11,6 +11,7 @@ import { initScrollspy } from "./scrollspy.js";
 import { initProjectModal } from "./project-modal.js";
 import { initReveal } from "./reveal.js";
 import { initTitle } from "./title.js";
+import { initIntro } from "./intro.js";
 
 // Each feature guarded on its own: one dying must not take the rest down.
 guard("theme", initTheme);
@@ -27,3 +28,4 @@ guard("scrollspy", initScrollspy);
 guard("project-modal", initProjectModal);
 guard("reveal", initReveal);
 guard("title", initTitle);
+guard("intro", initIntro);
