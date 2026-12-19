@@ -1,0 +1,78 @@
+{
+  "profile": {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "dateModified": "2026-12-18T00:00:00+07:00",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Darul Qutni",
+      "alternateName": "Daerul",
+      "url": "https://darulqutni.me/",
+      "image": "https://github.com/DarulQutni-Q.png",
+      "jobTitle": "Open-source contributor",
+      "description": "Information Systems student and open-source contributor, learning infrastructure and DevOps. Merged pull requests in Recordly, python-semver, Noctalia, and other projects.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universitas Malikussaleh"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lhokseumawe",
+        "addressRegion": "Aceh",
+        "addressCountry": "ID"
+      },
+      "knowsAbout": [
+        "Infrastructure",
+        "DevOps",
+        "Linux",
+        "Open Source",
+        "CachyOS",
+        "niri",
+        "Wayland"
+      ],
+      "sameAs": [
+        "https://github.com/DarulQutni-Q",
+        "https://www.linkedin.com/in/darulqutni",
+        "https://instagram.com/_qutni"
+      ]
+    }
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who is Darul Qutni?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Darul Qutni is an Information Systems student at Universitas Malikussaleh (UNIMAL) in Lhokseumawe, Aceh, Indonesia. He is an open-source contributor learning infrastructure and DevOps, and this site is his portfolio."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Darul Qutni the same person as Al-Daraqutni?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Al-Daraqutni was a hadith scholar who lived from 918 to 995. Darul Qutni on this site is a student in Aceh, Indonesia, who contributes to open-source software. The names look similar in search results, but they are different people."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does Darul Qutni work on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Coursework projects like CargoTrace and GardenMart, plus small merged pull requests in open-source projects such as Recordly, python-semver, and Noctalia. He runs Linux daily and is learning infrastructure and DevOps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I find Darul Qutni online?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On GitHub as DarulQutni-Q, and on this site, darulqutni.me. The SEE ALSO section above lists the rest."
+        }
+      }
+    ]
+  }
+}
