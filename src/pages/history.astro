@@ -1,0 +1,60 @@
+---
+import Base from "../layouts/Base.astro";
+import history from "../data/history.json";
+const highlights = history.filter((c) => c.highlight).length;
+---
+<Base title="History — Darul Qutni" description="Git-log style history of Darul Qutni: coursework, projects, and open-source commits." canonical="https://darulqutni.me/history/">
+  <section class="page-head">
+    <p class="synopsis"><span class="cmd">git</span> log --graph --all</p>
+  </section>
+  <section id="history">
+    
+    <div class="sec-row">
+      <h1 class="page-title">History</h1>
+      <span class="cmdline">$ <b>git log</b> --graph --oneline --all</span>
+    </div>
+
+    <div class="log-tools">
+      <span class="cmdline" id="log-count">{highlights} highlights · {history.length} commits total</span>
+      <button class="reset-btn" id="history-reset" type="button" hidden>reset filter · show all {history.length}</button>
+      <label class="search-wrap">
+        <span aria-hidden="true">/</span>
+        <input id="log-search" type="search" placeholder="search commits..." aria-label="Search commits" autocomplete="off" />
+      </label>
+    </div>
+    <div class="branch-legend" aria-hidden="true">
+      <span><i class="lane-main"></i>main · coursework</span>
+      <span><i class="lane-projects"></i>projects</span>
+      <span><i class="lane-oss"></i>oss</span>
+      <span><i class="lane-linux"></i>linux</span>
+    </div>
+
+    <div class="commit-list" id="commit-list">
+      <svg class="graph-svg" id="graph-svg" aria-hidden="true" focusable="false"></svg>
+
+      {history.map((c) => (
+      <article class="commit" data-branch={c.branch} data-tags={c.tags.join(" ")} style={`--lane:${c.lane}`} {...(c.highlight ? { "data-highlight": "" } : {})} {...(c.open ? { "data-open": "" } : {})} {...(c.merge ? { "data-merge": "" } : {})} id={c.id}>
+        <button class="commit-head" type="button" aria-expanded="false">
+          <span class="graph"><span class="dot"></span></span>
+          <span>
+            <span class="commit-meta"><span class="ref">{c.ref}</span><span>{c.branchLabel}</span><span>{c.date}</span><span class={`status ${c.statusClass}`}>{c.status}</span></span>
+            <span class="commit-title">{c.title}</span>
+            <span class="commit-sub">{c.sub}</span>
+            <span class="commit-tags">{c.tags.map((t) => <span data-tag={t}>--{t}</span>)}</span>
+          </span>
+        </button>
+        <div class="commit-detail" set:html={c.detailHtml} />
+      </article>
+      ))}
+      <p class="empty-log" id="empty-log">fatal: no matching commits. Reset the filter or change the search.</p>
+    </div>
+    <div class="center-btn history-more"><button class="cta" id="history-toggle" type="button" aria-expanded="false">View all history ({history.length} commits) <span aria-hidden="true">&rsaquo;</span></button></div>
+    <p class="kbd-hint">Keyboard: <kbd>j</kbd>/<kbd>k</kbd> move, <kbd>/</kbd> search, <kbd>Ctrl</kbd>+<kbd>K</kbd> jump. On a phone, tap a commit.</p>
+  </section>
+
+
+  <script>
+    import { initHistory } from "../scripts/history.js";
+    try { initHistory(); } catch {}
+  </script>
+</Base>
