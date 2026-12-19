@@ -71,6 +71,8 @@ const { title, description, canonical } = Astro.props;
   try { initTheme(); } catch {}
   import { initReveal } from "../scripts/reveal.js";
   try { initReveal(); } catch {}
+  import { initTitle } from "../scripts/title.js";
+  try { initTitle(); } catch {}
 </script>
 </body>
 </html>
