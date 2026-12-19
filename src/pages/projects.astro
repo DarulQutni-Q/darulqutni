@@ -1,0 +1,44 @@
+---
+import Base from "../layouts/Base.astro";
+import projects from "../data/projects.json";
+---
+<Base title="Projects — Darul Qutni" description="Projects by Darul Qutni: CargoTrace, GardenMart, a Noctalia widget, and SuaraHukum." canonical="https://darulqutni.me/projects/">
+  <section class="page-head">
+    <p class="synopsis"><span class="cmd">darul</span> --projects</p>
+    <h1 class="page-title">Projects</h1>
+    <p class="tech-note">Coursework that deployed, plus one widget other people use. Detail opens the story behind each card.</p>
+  </section>
+
+  <div class="project-grid">
+    {projects.map((p) => (
+    <article class="project">
+      {p.image ? (
+      <img class={p.image.class} src={p.image.src} width={p.image.width} height={p.image.height} decoding="async" alt={p.image.alt} loading="lazy" />
+      ) : (
+      <div class="shot" aria-hidden="true" set:html={p.shotHtml} />
+      )}
+      <h3>{p.title}</h3>
+      <p>{p.desc}</p>
+      <div class="tags">{p.tags.map((t) => <span>{t}</span>)}</div>
+      <div class="foot">
+        <button class="details detail-btn" type="button" data-detail={JSON.stringify({ title: p.title, detail: p.detail, tags: p.tags, link: p.link, image: p.image ? p.image.src : null })}>Detail &rarr;</button>
+      </div>
+    </article>
+    ))}
+  </div>
+
+  <p class="tech-note" style="margin-top:28px">Everything else lives on <a href="https://github.com/DarulQutni-Q?tab=repositories" target="_blank" rel="noopener">GitHub</a>.</p>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dlg-title">
+    <button class="dlg-close" type="button" data-dlg-close aria-label="Close">&times;</button>
+    <img data-dlg-img alt="" hidden />
+    <h2 id="dlg-title" data-dlg-title></h2>
+    <p data-dlg-body></p>
+    <p class="dlg-tags" data-dlg-tags></p>
+    <a class="cta" data-dlg-link href="#" target="_blank" rel="noopener">Open repo <span aria-hidden="true">&rsaquo;</span></a>
+  </dialog>
+  <script>
+    import { initProjectModal } from "../scripts/project-modal.js";
+    try { initProjectModal(); } catch {}
+  </script>
+</Base>
