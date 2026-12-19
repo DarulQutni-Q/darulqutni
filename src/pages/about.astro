@@ -1,0 +1,118 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="About — Darul Qutni" description="About Darul Qutni: changelog, roadmap, known bugs, and FAQ." canonical="https://darulqutni.me/about/">
+  <section class="page-head">
+    <p class="synopsis"><span class="cmd">man</span> darul</p>
+    <h1 class="page-title">About</h1>
+    <p class="tech-note">The long version: how I got here, what is planned, and the known bugs.</p>
+  </section>
+  <section id="changelog">
+    <h2 class="sec-title">Changelog</h2>
+
+    <div class="version" style="margin-top:14px">
+      <div class="version-head"><span class="v now">v0.3.0</span><span class="when">semester 3 · current</span><span class="tag">Current</span></div>
+      <ul>
+        <li><b>Added:</b> projects that actually deploy. CargoTrace live on AWS, GardenMart two apps one backend.</li>
+        <li><b>Added:</b> regular open source contributions, several merged PRs, one widget in a plugin store.</li>
+        <li><b>Changed:</b> how I learn. Read the source and the guide first, then write code.</li>
+      </ul>
+    </div>
+    <div class="version">
+      <div class="version-head"><span class="v">v0.2.0</span><span class="when">semester 2</span></div>
+      <ul>
+        <li><b>Added:</b> first project that ran end to end, database to UI.</li>
+        <li><b>Added:</b> Linux became the daily OS on my laptop.</li>
+        <li><b>Fixed:</b> the habit of stopping mid-tutorial without building anything.</li>
+      </ul>
+    </div>
+    <div class="version">
+      <div class="version-head"><span class="v">v0.1.0</span><span class="when">semester 1</span><span class="tag">Initial</span></div>
+      <ul>
+        <li><b>Added:</b> programming basics and computational thinking.</li>
+        <li><b>Added:</b> a GitHub account and the first commits.</li>
+        <li><b>Known issue:</b> direction unclear. Still being worked out, see ROADMAP.</li>
+      </ul>
+    </div>
+
+    <div class="diff-toggle" role="group" aria-label="Diff between versions">
+      <button type="button" data-diff="d12" aria-pressed="false">diff v0.1 &rarr; v0.2</button>
+      <button type="button" data-diff="d23" aria-pressed="true">diff v0.2 &rarr; v0.3</button>
+      <button type="button" data-diff="none" aria-pressed="false">hide diff</button>
+    </div>
+    <div class="diff changelog-diff" id="diff-d12" hidden>
+      <div class="ctx">@@ darul v0.1.0 &rarr; v0.2.0 @@</div>
+      <div class="del">- learning from tutorials, stopping halfway</div>
+      <div class="add">+ first project runs end to end</div>
+      <div class="add">+ Linux becomes the daily OS</div>
+      <div class="ctx">  the basics carried over</div>
+    </div>
+    <div class="diff changelog-diff" id="diff-d23">
+      <div class="ctx">@@ darul v0.2.0 &rarr; v0.3.0 @@</div>
+      <div class="del">- projects stop at localhost and a report</div>
+      <div class="add">+ projects deployed and used</div>
+      <div class="add">+ merged PRs in other people's repos</div>
+      <div class="add">+ widget in the plugin store</div>
+      <div class="ctx">  Linux stays the daily OS</div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <h2 class="sec-title">Roadmap</h2>
+    <div class="roadmap-note"><b>UNMERGED</b> - this branch is not merged yet, so what follows can still change.</div>
+    <ul class="roadmap">
+      <li>
+        <span class="graph"><span class="dot"></span></span>
+        <span>
+          <span class="r-meta">PLANNED · NOT STARTED</span><br>
+          <span class="r-title">Backend and fullstack, deeper</span><br>
+          <span class="r-sub">Databases, API design, deploys. Slowly understanding why things work.</span>
+        </span>
+      </li>
+      <li>
+        <span class="graph"><span class="dot"></span></span>
+        <span>
+          <span class="r-meta">PLANNED · ONGOING</span><br>
+          <span class="r-title">Keep contributing to open source</span><br>
+          <span class="r-sub">Small, focused PRs in gradually bigger repos. Keep the heatmap from going fully empty.</span>
+        </span>
+      </li>
+      <li>
+        <span class="graph"><span class="dot"></span></span>
+        <span>
+          <span class="r-meta">PLANNED · v1.0</span><br>
+          <span class="r-title">Graduate</span><br>
+          <span class="r-sub">v1.0.0, the first stable release. After that the branch reopens and the next direction gets decided then.</span>
+        </span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="bugs">
+    <h2 class="sec-title">Bugs</h2>
+    <ul class="bugs">
+      <li><b>No professional work experience yet.</b> Everything in HISTORY is coursework and open source.</li>
+      <li><b>Fundamentals still under construction.</b> Semester 3 is early. A lot only clicks after hitting the problem directly.</li>
+      <li><b>Sleeps too deeply.</b> Once, 10 alarms and dozens of calls did not wake me. Sound alarms do not work. The fix is the sleep schedule.</li>
+      <li><b>Empty heatmap days still happen.</b> My own desktop widget keeps the heatmap on screen all day.</li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec-title">Frequently Asked Questions</h2>
+    <ul class="bugs">
+      <li><b>Who is Darul Qutni?</b> Darul Qutni is an Information Systems student at Universitas Malikussaleh (UNIMAL) in Lhokseumawe, Aceh, Indonesia. He is an open-source contributor learning infrastructure and DevOps, and this site is his portfolio.</li>
+      <li><b>Is Darul Qutni the same person as Al-Daraqutni?</b> No. Al-Daraqutni was a hadith scholar who lived from 918 to 995. Darul Qutni on this site is a student in Aceh, Indonesia, who contributes to open-source software. The names look similar in search results, but they are different people.</li>
+      <li><b>What does Darul Qutni work on?</b> Coursework projects like CargoTrace and GardenMart, plus small merged pull requests in open-source projects such as Recordly, python-semver, and Noctalia. He runs Linux daily and is learning infrastructure and DevOps.</li>
+      <li><b>Where can I find Darul Qutni online?</b> On GitHub as <a href="https://github.com/DarulQutni-Q" target="_blank" rel="noopener">DarulQutni-Q</a>, and on this site, darulqutni.me. The SEE ALSO section above lists the rest.</li>
+    </ul>
+  </section>
+
+
+  <script>
+    import { initDiff } from "../scripts/diff.js";
+    import { initCopy } from "../scripts/copy.js";
+    try { initDiff(); } catch {}
+    try { initCopy(); } catch {}
+  </script>
+</Base>
