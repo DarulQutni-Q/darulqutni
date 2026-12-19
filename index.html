@@ -28,7 +28,31 @@
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
 <title>Darul Qutni — Information Systems Student, OSS Contributor</title>
-<style>@font-face{font-family:'Inter Fallback';src:local('Arial');size-adjust:107.64%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}@font-face{font-family:'JetBrains Mono Fallback';src:local('Courier New');size-adjust:100%;ascent-override:102%;descent-override:30%;line-gap-override:0%}</style>
+<style>@font-face{font-family:'Inter Fallback';src:local('Arial');size-adjust:107.64%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}@font-face{font-family:'JetBrains Mono Fallback';src:local('Courier New');size-adjust:100%;ascent-override:102%;descent-override:30%;line-gap-override:0%}
+/* man page commit: one heading, hairlines, no pills */
+.man-sec{font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.14em;margin:0 0 6px;color:var(--ink)}
+.man-note{font-family:var(--mono);font-size:12px;color:var(--faint);margin:0 0 18px}
+.man-sub{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.12em;margin:36px 0 10px;color:var(--ink)}
+#versioning .man-sub:first-of-type{margin-top:14px}
+.headline .grey{color:inherit}
+.chip,.tags span,.blog .tags span,.project .tags span,.commit-tags span,.version-head .tag{border:0!important;border-radius:0!important;background:none!important;padding:0!important;font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--muted)}
+.tags,.commit-tags{display:flex;gap:14px;flex-wrap:wrap}
+.tech-name{font-family:var(--mono);font-size:13px;color:var(--muted);margin-right:16px;line-height:2}
+.cta{border:0!important;background:none!important;color:var(--ink)!important;font-family:var(--mono);font-size:14px;padding:0!important;border-radius:0!important;text-decoration:underline;text-underline-offset:4px}
+.cta::before{content:"[ "}.cta::after{content:" ]"}
+.cta span{display:none}
+.project{border-radius:0!important;border-left:0!important;border-right:0!important;border-top:1px solid var(--line)!important;border-bottom:0!important;box-shadow:none!important}
+.project .shot-img,.shot-img{border-radius:0!important}
+.marquee{overflow:visible!important;mask-image:none!important}
+.marquee-track{animation:none!important;flex-wrap:wrap;width:auto!important}
+.marquee .dup{display:none!important}
+.avatar,.avatar img{border-radius:0!important}
+.search-wrap,.palette,.diff,.version,.activity-card{border-radius:0!important}
+.blog,.heatmap-wrap,.activity .card{border-radius:0!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+.year-tabs button{border-radius:0!important;font-family:var(--mono)}
+.foot-quote{font-size:13px;color:var(--faint);margin:28px 0 0}
+.view-all{font-family:var(--mono);font-size:13px}
+</style>
 <link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/inter-400.woff2') format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/inter-500.woff2') format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/inter-600.woff2') format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/inter-700.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/jetbrains-mono-400.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/jetbrains-mono-500.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/jetbrains-mono-600.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/jetbrains-mono-700.woff2') format('woff2')}</style>
@@ -97,7 +121,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .eyebrow,.learning h3,.project .tags span,.project .details,.blog .tags span,
 .commit-meta .status,.version-head .tag,.roadmap .r-meta,.roadmap-note b,
 .quote .who,.branch-legend,.foot-col h3{
-  font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;
+  font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.08em;
 }
 /* Mono button type: same treatment for every button with mono text. */
 .text-btn,.diff-toggle button,.reset-btn,.copy-btn{
@@ -148,6 +172,7 @@ main{padding:0 20px}
 
 section{padding:88px 0 4px;scroll-margin-top:76px}
 .sec-title{font-size:28px;font-weight:500;letter-spacing:-.02em;margin:0;line-height:1.2}
+.man-sec{display:block;font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--ink);margin:0 0 6px;padding:0}
 .sec-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .view-all{font-size:14px;color:var(--muted);white-space:nowrap}
 .view-all:hover{color:var(--ink)}
@@ -213,9 +238,7 @@ button.chip:hover{border-color:var(--accent);color:var(--accent-ink)}
 .tech-note{color:var(--muted);font-size:14px;margin:10px 0 0}
 .tech-rows{margin-top:26px;display:grid;gap:12px}
 .marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.marquee-track{display:flex;gap:10px;width:max-content;animation:slide 36s linear infinite}
-.marquee.rev .marquee-track{animation-direction:reverse}
-.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track{display:flex;gap:10px;flex-wrap:wrap}
 @keyframes slide{to{transform:translateX(-50%)}}
 .tech-rows.inline .marquee{overflow:visible;mask-image:none}
 .tech-rows.inline .marquee-track{flex-wrap:wrap;width:auto;animation:none}
@@ -335,7 +358,7 @@ button.tech-chip[aria-pressed="true"]{border-color:var(--accent);color:var(--acc
 .commit-meta .status.merged,.commit-meta .status.live{color:var(--accent-ink)}
 .commit-title{font-size:16.5px;font-weight:500;line-height:1.35;overflow-wrap:break-word;display:block}
 .commit-sub{color:var(--muted);font-size:14px;margin-top:2px;display:block}
-.commit-tags{font-family:var(--mono);font-size:11px;color:var(--faint);margin-top:7px;display:block}
+.commit-tags{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:7px;display:block}
 .commit-tags span{margin-right:10px}
 .commit-tags span.hit{color:var(--accent-ink);font-weight:600}
 .commit-detail{display:none;padding:2px 8px 24px calc(var(--gutter) + 4px);font-size:14.5px}
@@ -353,7 +376,7 @@ button.tech-chip[aria-pressed="true"]{border-color:var(--accent);color:var(--acc
 .empty-log{padding:28px 0;font-family:var(--mono);font-size:13px;color:var(--muted);display:none}
 .empty-log.show{display:block}
 .kbd-hint{font-size:13px;color:var(--faint);margin-top:14px}
-kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line-2);border-bottom-width:2px;border-radius:4px;padding:1px 5px;color:var(--muted);background:var(--bg-2)}
+kbd{font-family:var(--mono);font-size:12px;border:1px solid var(--line-2);border-bottom-width:2px;border-radius:4px;padding:1px 5px;color:var(--muted);background:var(--bg-2)}
 
 /* ---------- blogs ---------- */
 .blog-list{display:grid;gap:18px;margin-top:30px}
@@ -380,7 +403,7 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line-2);border
   border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-top:28px;background:var(--bg);
 }
 .activity .months{
-  display:grid;grid-template-columns:repeat(12,1fr);font-size:11px;color:var(--faint);
+  display:grid;grid-template-columns:repeat(12,1fr);font-size:12px;color:var(--faint);
   font-family:var(--mono);margin-bottom:8px;
 }
 .heatgrid{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;gap:2.5px}
@@ -432,7 +455,7 @@ kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--line-2);border
 
 /* ---------- footer ---------- */
 .quote{padding:104px 0 10px;text-align:center}
-.quote .rule{display:flex;align-items:center;gap:16px;color:var(--faint);font-size:11px;margin-bottom:52px}
+.quote .rule{display:flex;align-items:center;gap:16px;color:var(--faint);font-size:12px;margin-bottom:52px}
 .quote .rule::before,.quote .rule::after{content:"";flex:1;border-top:1px solid var(--line)}
 .quote blockquote{
   margin:0;font-family:var(--sans);font-style:italic;letter-spacing:-.01em;
@@ -483,7 +506,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 .foot-art figcaption{
   position:absolute;z-index:2;bottom:14px;
   left:max(16px,calc(50vw - 360px));
-  font-family:var(--mono);font-size:11px;letter-spacing:.02em;
+  font-family:var(--mono);font-size:12px;letter-spacing:.02em;
   color:rgba(255,255,255,.78);text-shadow:0 1px 8px rgba(0,0,0,.65);
 }
 .foot-bar{
@@ -529,7 +552,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 }
 .palette li button small{color:var(--faint)}
 .palette li button.sel{background:var(--bg-3);color:var(--ink)}
-.palette .pal-foot{border-top:1px solid var(--line);padding:8px 16px;font-family:var(--mono);font-size:11px;color:var(--faint)}
+.palette .pal-foot{border-top:1px solid var(--line);padding:8px 16px;font-family:var(--mono);font-size:12px;color:var(--faint)}
 
 /* ---------- responsive ---------- */
 @media (max-width:640px){
@@ -611,7 +634,6 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <div class="avatar"><span aria-hidden="true">DQ</span><img fetchpriority="high" src="https://github.com/DarulQutni-Q.png?size=256" alt="Darul Qutni" width="256" height="256" onerror="this.remove()" /></div>
       <div class="id-name">
         <h1>Darul Qutni
-          <svg width="21" height="21" viewBox="0 0 24 24" aria-label="verified"><path fill="#1d9bf0" d="M12 1.8 14.5 4l3.3-.3.9 3.2 3 1.4-1.2 3.1 1.2 3.1-3 1.4-.9 3.2-3.3-.3L12 21.2 9.5 19l-3.3.3-.9-3.2-3-1.4L3.5 11.6 2.3 8.5l3-1.4.9-3.2 3.3.3z"/><path fill="#fff" d="m10.6 15.6-3-3 1.4-1.4 1.6 1.6 4.4-4.4 1.4 1.4z"/></svg>
         </h1>
         <div class="id-sub">darul(1) · v0.3.0 · semester 3 · Lhokseumawe, Aceh</div>
         <div class="socials">
@@ -623,17 +645,17 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       </div>
     </div>
 
-    <p class="headline">Information Systems student. <span class="grey">I contribute to open source and learn infrastructure and DevOps.</span></p>
+    <p class="headline">Information Systems student. I contribute to open source and learn infrastructure and DevOps.</p>
 
 
     <p class="bio">Semester 3, Information Systems, UNIMAL. Coursework runs on
-      <button class="chip" type="button" data-tech="laravel" style="--c:#ff2d20"><img class="tech-logo" src="https://cdn.simpleicons.org/laravel/ff2d20" alt="Laravel logo" width="16" height="16" loading="lazy" />Laravel</button>
+      Laravel
       and
-      <button class="chip" type="button" data-tech="flutter" style="--c:#02569b"><img class="tech-logo" src="https://cdn.simpleicons.org/flutter/13b9fd" alt="Flutter logo" width="16" height="16" loading="lazy" />Flutter</button>.
+      Flutter.
       Outside class I send PRs to open source repos, I am learning
-      <button class="chip" type="button" data-tech="rust" style="--c:#dea584"><img class="tech-logo" src="https://cdn.simpleicons.org/rust/d34516" alt="Rust logo" width="16" height="16" loading="lazy" />Rust</button>,
+      Rust,
       and my laptop runs
-      <button class="chip" type="button" data-tech="linux" style="--c:#f5c518"><img class="tech-logo" src="https://cdn.simpleicons.org/linux/f5c518" alt="Linux logo" width="16" height="16" loading="lazy" />Linux</button>
+      Linux
       every day. I write code in Neovim on CachyOS with niri. Friends call me Daerul.</p>
 
     <div class="cta-row">
@@ -645,13 +667,8 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 
   <!-- ============ OPTIONS / Technologies ============ -->
   <section id="options">
-    <p class="eyebrow">OPTIONS <span class="hint">technologies as flags</span></p>
-    <div class="tech-head">
-      <h2 class="sec-title">Technologies</h2>
-      <button class="icon-btn" id="tech-toggle" type="button" aria-pressed="false" aria-label="Toggle inline or marquee layout" title="Inline / marquee">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-      </button>
-    </div>
+    <h2 class="man-sec">OPTIONS</h2>
+    <p class="man-note">technologies as flags</p>
     <p class="tech-note">The ones I actually use. Proof is in the projects and commits below.</p>
 
     <div class="tech-rows" id="tech-rows">
@@ -663,16 +680,16 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
     <div class="learning">
       <h3>LEARNING, NOT CLAIMED YET</h3>
       <div class="row">
-        <span class="chip" style="--c:#00add8"><img class="tech-logo" src="https://cdn.simpleicons.org/go/00add8" alt="Go logo" width="16" height="16" loading="lazy" />Go</span>
-        <span class="chip" style="--c:#326ce5"><img class="tech-logo" src="https://cdn.simpleicons.org/kubernetes/326ce5" alt="Kubernetes logo" width="16" height="16" loading="lazy" />Kubernetes</span>
-        <span class="chip" style="--c:#7b42bc"><img class="tech-logo" src="https://cdn.simpleicons.org/terraform/844fba" alt="Terraform logo" width="16" height="16" loading="lazy" />Terraform</span>
-        <span class="chip" style="--c:#ee0000"><img class="tech-logo" src="https://cdn.simpleicons.org/ansible/ee0000" alt="Ansible logo" width="16" height="16" loading="lazy" />Ansible</span>
-        <span class="chip" style="--c:#0f1689"><img class="tech-logo" src="https://cdn.simpleicons.org/helm/6b7fd7" alt="Helm logo" width="16" height="16" loading="lazy" />Helm</span>
-        <span class="chip" style="--c:#e6522c"><img class="tech-logo" src="https://cdn.simpleicons.org/prometheus/e6522c" alt="Prometheus logo" width="16" height="16" loading="lazy" />Prometheus</span>
-        <span class="chip" style="--c:#f46800"><img class="tech-logo" src="https://cdn.simpleicons.org/grafana/f46800" alt="Grafana logo" width="16" height="16" loading="lazy" />Grafana</span>
-        <span class="chip" style="--c:#009639"><img class="tech-logo" src="https://cdn.simpleicons.org/nginx/009639" alt="Nginx logo" width="16" height="16" loading="lazy" />Nginx</span>
-        <span class="chip" style="--c:#2088ff"><img class="tech-logo" src="https://cdn.simpleicons.org/githubactions/2088ff" alt="Githubactions logo" width="16" height="16" loading="lazy" />GitHub Actions</span>
-        <span class="chip" style="--c:#ed8b00"><img class="tech-logo" src="https://cdn.simpleicons.org/openjdk/ed8b00" alt="Openjdk logo" width="16" height="16" loading="lazy" />Java</span>
+        <span class="tech-name">Go</span>
+        <span class="tech-name">Kubernetes</span>
+        <span class="tech-name">Terraform</span>
+        <span class="tech-name">Ansible</span>
+        <span class="tech-name">Helm</span>
+        <span class="tech-name">Prometheus</span>
+        <span class="tech-name">Grafana</span>
+        <span class="tech-name">Nginx</span>
+        <span class="tech-name">GitHub Actions</span>
+        <span class="tech-name">Java</span>
       </div>
     </div>
 
@@ -680,11 +697,9 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 
   <!-- ============ Projects ============ -->
   <section id="projects">
-    <p class="eyebrow">PROJECTS <span class="hint">each one has a repo or a live link</span></p>
-    <div class="sec-row">
-      <h2 class="sec-title">Projects</h2>
+    <h2 class="man-sec">PROJECTS</h2>
+    <p class="man-note">each one has a repo or a live link</p>
       <a class="view-all" href="https://github.com/DarulQutni-Q?tab=repositories" target="_blank" rel="noopener">View all projects &rarr;</a>
-    </div>
 
     <div class="project-grid">
       <article class="project">
@@ -735,19 +750,13 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
     </div>
-
-    <div class="center-btn">
-      <a class="cta" href="https://github.com/DarulQutni-Q?tab=repositories" target="_blank" rel="noopener">View all projects <span aria-hidden="true">&rsaquo;</span></a>
-    </div>
   </section>
 
   <!-- ============ HISTORY / git log ============ -->
   <section id="history">
-    <p class="eyebrow">HISTORY <span class="hint">click a commit for details</span></p>
-    <div class="sec-row">
-      <h2 class="sec-title">History</h2>
+    <h2 class="man-sec">HISTORY</h2>
+    <p class="man-note">click a commit for details</p>
       <span class="cmdline">$ <b>git log</b> --graph --oneline --all</span>
-    </div>
 
     <div class="log-tools">
       <span class="cmdline" id="log-count">8 highlights · 30 commits total</span>
@@ -767,11 +776,28 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
     <div class="commit-list" id="commit-list">
       <svg class="graph-svg" id="graph-svg" aria-hidden="true" focusable="false"></svg>
 
+      <article class="commit" data-branch="oss" data-tags="oss" style="--lane:2" data-highlight id="c-dockercli">
+        <button class="commit-head" type="button" aria-expanded="false">
+          <span class="graph"><span class="dot"></span></span>
+          <span>
+            <span class="commit-meta"><span class="ref">#7561</span><span>oss</span><span>19 Dec 2026</span><span class="status merged">MERGED</span></span>
+            <span class="commit-title">add file completion for --file and --iidfile flags in docker build</span>
+            <span class="commit-sub">Merged into docker/cli, 19 Dec 2026.</span>
+            <span class="commit-tags"><span data-tag="oss">--oss</span></span>
+          </span>
+        </button>
+        <div class="commit-detail">
+          <p>File completion for the --file and --iidfile flags in docker build. Merged 19 Dec 2026.</p>
+          <div class="diff"><div class="add">+ status: merged 19 Dec 2026</div></div>
+          <p class="links"><a href="https://github.com/docker/cli/pull/7561" target="_blank" rel="noopener">github.com/docker/cli/pull/7561</a></p>
+        </div>
+      </article>
+
       <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" data-highlight id="c-opencode">
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">#72292</span><span>oss</span><span>18 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-meta"><span class="ref">#72292</span><span>oss</span><span>18 Dec 2026</span><span class="status open">OPEN</span></span>
             <span class="commit-title">fix(acp): report usage when a turn fails</span>
             <span class="commit-sub">anomalyco/opencode#72292. Usage was lost when an ACP turn failed.</span>
             <span class="commit-tags"><span data-tag="oss">--oss</span></span>
@@ -787,7 +813,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">#170833</span><span>oss</span><span>17 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-meta"><span class="ref">#170833</span><span>oss</span><span>17 Dec 2026</span><span class="status open">OPEN</span></span>
             <span class="commit-title">Implement mutateInstance in ItemUsageTests</span>
             <span class="commit-sub">elastic/elasticsearch#170833. A slice of the mutateInstance test migration.</span>
             <span class="commit-tags"><span data-tag="oss">--oss</span></span>
@@ -819,7 +845,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">#2955</span><span>oss</span><span>16 Dec 2026</span><span class="status open">Open</span></span>
+            <span class="commit-meta"><span class="ref">#2955</span><span>oss</span><span>16 Dec 2026</span><span class="status open">OPEN</span></span>
             <span class="commit-title">fix(ci): root-relative .termul ignore for biome</span>
             <span class="commit-sub">gnoviawan/troupe#2955. Biome skipped files in sub-agent worktrees.</span>
             <span class="commit-tags"><span data-tag="oss">--oss</span></span>
@@ -1044,22 +1070,6 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </div>
       </article>
 
-      <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" data-highlight id="c-dockercli">
-        <button class="commit-head" type="button" aria-expanded="false">
-          <span class="graph"><span class="dot"></span></span>
-          <span>
-            <span class="commit-meta"><span class="ref">#7561</span><span>oss</span><span>Dec 2026</span><span class="status open">OPEN</span></span>
-            <span class="commit-title">open: docker/cli#7561</span>
-            <span class="commit-sub">A PR in the Docker CLI repo. CI never ran on it.</span>
-            <span class="commit-tags"><span data-tag="oss">--oss</span></span>
-          </span>
-        </button>
-        <div class="commit-detail">
-          <p>The change is up, but the checks never started, so it sits blocked on infrastructure rather than review.</p>
-          <div class="diff"><div class="ctx">  status: open, CI never ran</div></div>
-          <p class="links"><a href="https://github.com/docker/cli/pull/7561" target="_blank" rel="noopener">github.com/docker/cli/pull/7561</a></p>
-        </div>
-      </article>
 
       <article class="commit" data-branch="oss" data-tags="oss" data-open style="--lane:2" id="c-crafti18n">
         <button class="commit-head" type="button" aria-expanded="false">
@@ -1314,9 +1324,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 
   <!-- ============ Blogs ============ -->
   <section id="blogs">
-    <p class="eyebrow">BLOGS <span class="hint">notes</span></p>
-    <div class="sec-row">
-      <h2 class="sec-title">Blogs</h2>
+    <h2 class="man-sec">BLOGS</h2>
           </div>
 
     <div class="blog-list">
@@ -1377,9 +1385,8 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 
   <!-- ============ GitHub Activity ============ -->
   <section id="activity">
-    <p class="eyebrow">ACTIVITY <span class="hint">from GitHub</span></p>
-    <div class="sec-row">
-      <h2 class="sec-title">GitHub Activity</h2>
+    <h2 class="man-sec">ACTIVITY</h2>
+    <p class="man-note">from GitHub</p>
       <div class="year-tabs" role="group" aria-label="Activity year">
         <button type="button" data-year="2026" aria-pressed="true">2026</button>
         <button type="button" data-year="2025" aria-pressed="false">2025</button>
@@ -1400,9 +1407,9 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
   </section>
 
   <!-- ============ CHANGELOG ============ -->
-  <section id="changelog">
-    <p class="eyebrow">CHANGELOG <span class="hint">darul, versioned</span></p>
-    <h2 class="sec-title">Changelog</h2>
+  <section id="versioning">
+    <h2 class="man-sec">VERSIONING</h2>
+    <div id="changelog"><h3 class="man-sub">CHANGELOG</h3>
 
     <div class="version" style="margin-top:14px">
       <div class="version-head"><span class="v now">v0.3.0</span><span class="when">semester 3 · current</span><span class="tag">Current</span></div>
@@ -1449,12 +1456,9 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <div class="add">+ widget in the plugin store</div>
       <div class="ctx">  Linux stays the daily OS</div>
     </div>
-  </section>
-
-  <!-- ============ ROADMAP ============ -->
-  <section id="roadmap">
-    <p class="eyebrow">ROADMAP <span class="hint">the unmerged branch</span></p>
-    <h2 class="sec-title">Roadmap</h2>
+  
+    </div>
+    <div id="roadmap"><h3 class="man-sub">ROADMAP</h3>
     <div class="roadmap-note"><b>UNMERGED</b> - this branch is not merged yet, so what follows can still change.</div>
     <ul class="roadmap">
       <li>
@@ -1482,24 +1486,22 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
         </span>
       </li>
     </ul>
-  </section>
-
-  <!-- ============ BUGS ============ -->
-  <section id="bugs">
-    <p class="eyebrow">BUGS <span class="hint">like a real man page</span></p>
-    <h2 class="sec-title">Bugs</h2>
+  
+    </div>
+    <div id="bugs"><h3 class="man-sub">BUGS</h3>
     <ul class="bugs">
       <li><b>No professional work experience yet.</b> Everything in HISTORY is coursework and open source.</li>
       <li><b>Fundamentals still under construction.</b> Semester 3 is early. A lot only clicks after hitting the problem directly.</li>
       <li><b>Sleeps too deeply.</b> Once, 10 alarms and dozens of calls did not wake me. Sound alarms do not work. The fix is the sleep schedule.</li>
       <li><b>Empty heatmap days still happen.</b> My own desktop widget keeps the heatmap on screen all day.</li>
     </ul>
+      </div>
   </section>
 
   <!-- ============ SEE ALSO ============ -->
   <section id="see-also">
-    <p class="eyebrow">SEE ALSO <span class="hint">cross references</span></p>
-    <h2 class="sec-title">See Also</h2>
+    <h2 class="man-sec">SEE ALSO</h2>
+    <p class="man-note">cross references</p>
     <div class="see-also">
       <div><span class="k">github(1)</span><a href="https://github.com/DarulQutni-Q" target="_blank" rel="noopener">github.com/DarulQutni-Q</a></div>
       <div><span class="k">email(1)</span><a href="mailto:darulqutni512@gmail.com">darulqutni512@gmail.com</a><button class="copy-btn" id="copy-email" type="button">copy</button></div>
@@ -1511,8 +1513,8 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
 
   <!-- ============ FAQ ============ -->
   <section id="faq">
-    <p class="eyebrow">FAQ <span class="hint">same name, different person</span></p>
-    <h2 class="sec-title">Frequently Asked Questions</h2>
+    <h2 class="man-sec">FAQ</h2>
+    <p class="man-note">same name, different person</p>
     <ul class="bugs">
       <li><b>Who is Darul Qutni?</b> Darul Qutni is an Information Systems student at Universitas Malikussaleh (UNIMAL) in Lhokseumawe, Aceh, Indonesia. He is an open-source contributor learning infrastructure and DevOps, and this site is his portfolio.</li>
       <li><b>Is Darul Qutni the same person as Al-Daraqutni?</b> No. Al-Daraqutni was a hadith scholar who lived from 918 to 995. Darul Qutni on this site is a student in Aceh, Indonesia, who contributes to open-source software. The names look similar in search results, but they are different people.</li>
@@ -1520,13 +1522,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       <li><b>Where can I find Darul Qutni online?</b> On GitHub as <a href="https://github.com/DarulQutni-Q" target="_blank" rel="noopener">DarulQutni-Q</a>, and on this site, darulqutni.me. The SEE ALSO section above lists the rest.</li>
     </ul>
   </section>
-
-  <!-- ============ footer ============ -->
-  <section class="quote" aria-label="Quote">
-    <div class="rule" aria-hidden="true">&#9672;</div>
-    <blockquote id="quote-text">"Great things are done by a series of small things brought together."</blockquote>
-    <div class="who">VINCENT VAN GOGH</div>
-  </section>
+  <!-- footer -->
 
   <footer>
     <div class="foot-cols">
@@ -1564,6 +1560,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 0 0}
       </div>
     </div>
 
+    <p class="foot-quote">&ldquo;Great things are done by a series of small things brought together.&rdquo; Vincent van Gogh</p>
     <div class="foot-bar">
       <span>&copy; 2026 Designed &amp; Developed by <b>Darul Qutni</b></span>
       <span class="right">
