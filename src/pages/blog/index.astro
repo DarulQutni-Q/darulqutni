@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
-const posts = (await getCollection("blog")).sort((a, b) => a.data.order - b.data.order);
+const posts = (await getCollection("blog")).sort((a, b) => a.data.datePublished.localeCompare(b.data.datePublished));
 ---
 <Base title="Blog — Darul Qutni" description="Notes by Darul Qutni on Linux, CI/CD, and open-source fixes." canonical="https://darulqutni.me/blog/">
   <section class="page-head">
