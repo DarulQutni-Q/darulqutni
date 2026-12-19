@@ -145,7 +145,7 @@ export function initHistory() {
     if (logCount) {
       if (filtering) logCount.textContent = `${shown} of ${commits.length} commits · filtered`;
       else if (expandedAll) logCount.textContent = `${commits.length} of ${commits.length} commits · 4 branches`;
-      else logCount.textContent = `${shown} highlights · ${commits.length} commits total`;
+      else logCount.textContent = `${shown} highlights`;
     }
     if (historyReset) historyReset.hidden = !filtering;
     if (historyToggle) {
