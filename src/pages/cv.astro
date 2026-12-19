@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import projects from "../data/projects.json";
+---
+<Base title="CV — Darul Qutni" description="CV of Darul Qutni, Information Systems student at UNIMAL and open-source contributor." canonical="https://darulqutni.me/cv/">
+  <section class="page-head cv">
+    <p class="synopsis"><span class="cmd">man</span> darul</p>
+    <h1 class="page-title">Darul Qutni</h1>
+    <p class="tech-note">Information Systems student and open-source contributor, learning infrastructure and DevOps. Lhokseumawe, Aceh, Indonesia.</p>
+    <p class="cv-contact">
+      <a href="mailto:darulqutni512@gmail.com">darulqutni512@gmail.com</a> ·
+      <a href="https://github.com/DarulQutni-Q" target="_blank" rel="noopener">github.com/DarulQutni-Q</a> ·
+      <a href="https://darulqutni.me/">darulqutni.me</a>
+    </p>
+    <button class="cta print-btn" type="button" onclick="window.print()">Print / save PDF <span aria-hidden="true">&rsaquo;</span></button>
+
+    <h2 class="cv-h">Education</h2>
+    <div class="cv-row"><div><b>Universitas Malikussaleh (UNIMAL)</b><br />Information Systems, semester 3. GPA 3.86.</div><span>2025 — now</span></div>
+    <div class="cv-row"><div><b>MAN 1 Bireuen</b></div><span>graduated</span></div>
+
+    <h2 class="cv-h">Open source</h2>
+    <ul class="cv-list">
+      <li>docker/cli — shell completion for <code>docker build --file</code> and <code>--iidfile</code>, merged.</li>
+      <li>larastan/larastan — chunkById model property checking, merged.</li>
+      <li>python-semver/python-semver — fix shipped in release 3.2.2.</li>
+      <li>webadderallorg/Recordly — capture fix on niri, merged.</li>
+      <li>noctalia-dev/noctalia — merged contribution; my GitHub contributions widget is in the plugin store.</li>
+      <li>dreamshiftdev/dreamshift — README download link fix, merged.</li>
+    </ul>
+
+    <h2 class="cv-h">Projects</h2>
+    {projects.map((p) => (
+      <div class="cv-row"><div><b>{p.title}</b><br />{p.desc}</div><span>{p.tags.join(", ")}</span></div>
+    ))}
+
+    <h2 class="cv-h">Skills</h2>
+    <p class="cv-p">Laravel, PHP, MySQL, Flutter, Dart, FastAPI, Python, TypeScript, React, Linux, Docker, Git, GitHub Actions, AWS, Neovim. Learning: Rust, infrastructure and DevOps.</p>
+
+    <h2 class="cv-h">Certification</h2>
+    <div class="cv-row"><div><b>Oracle SQL Award</b></div><span>Dec 2026</span></div>
+  </section>
+</Base>
