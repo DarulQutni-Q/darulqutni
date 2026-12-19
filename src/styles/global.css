@@ -591,3 +591,8 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){
   ::view-transition-old(root),::view-transition-new(root){animation:none}
 }
+.foot{display:flex;align-items:center;justify-content:space-between}
+.foot-links{display:inline-flex;gap:14px;align-items:center}
+.foot-links a{display:inline-flex;color:inherit;opacity:.75;transition:opacity .15s ease}
+.foot-links a:hover{opacity:1}
+.foot-links svg{width:19px;height:19px;fill:currentColor}
