@@ -669,3 +669,7 @@ section:hover .sec-title::before{opacity:1;transform:translateY(-50%) scale(1)}
   padding:2px 1px;
 }
 .cv a:hover,.tech-note a:hover,.see-also a:hover{opacity:.75}
+.view-all{position:relative;text-decoration:none}
+.view-all::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:currentColor;transition:right .22s ease}
+.view-all:hover::after{right:0}
+.view-all:hover{text-decoration:none}
