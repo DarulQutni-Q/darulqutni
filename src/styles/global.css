@@ -662,3 +662,10 @@ section:hover .sec-title::before{opacity:1;transform:translateY(-50%) scale(1)}
 .commit[data-branch="projects"] .graph .dot{color:var(--accent)}
 .commit[data-branch="linux"] .graph .dot{color:var(--branch-linux)}
 .sec-title::before{display:none}
+
+/* links look clickable */
+.cv a,.tech-note a,.see-also a,.page-foot a,.blog p a,.bugs a{
+  text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;
+  padding:2px 1px;
+}
+.cv a:hover,.tech-note a:hover,.see-also a:hover{opacity:.75}
