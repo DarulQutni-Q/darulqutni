@@ -1,0 +1,44 @@
+# Darul Qutni
+
+> Darul Qutni is an Information Systems student at Universitas Malikussaleh (UNIMAL) in Lhokseumawe, Aceh, Indonesia, and an open-source contributor learning infrastructure and DevOps.
+
+Darul Qutni is in semester 3 of the Information Systems program at UNIMAL. His work focuses on infrastructure, DevOps, and open-source contributions to tools he uses daily, including Larastan, Noctalia, Recordly, and python-semver. This site is his portfolio: projects, a git-log style history of merged pull requests, and notes on what he builds and fixes. He is a student in Aceh, Indonesia, not the 10th-century hadith scholar ad-Daruquthni.
+
+## Pages
+
+- [Homepage](https://darulqutni.me/): Portfolio of Darul Qutni, Information Systems student and open-source contributor, with projects, contribution history, and writing.
+
+## Writing
+
+- [Checking Model Properties in Larastan's chunkById Family](https://darulqutni.me/blog/checking-model-properties-in-larastan-chunkbyid/): Making Larastan check column names in chunkById and friends in larastan/larastan#2688, merged 18 December 2026.
+- [Fixing Recordly Screen Capture on niri](https://darulqutni.me/blog/fixing-recordly-capture-on-niri/): Fixing Recordly portal capture on the niri compositor in webadderallorg/Recordly#1408, merged 12 December 2026.
+- [Why I Run Linux Everywhere](https://darulqutni.me/blog/why-i-run-linux-everywhere/): Running CachyOS, niri, and Noctalia daily, and fixing upstream what breaks.
+- [Notes on CI/CD Pipelines](https://darulqutni.me/blog/notes-on-cicd-pipelines/): CI/CD notes from the pull request sender side: small PRs, local tests, readable checks.
+
+## Open-source contributions
+
+- [gnoviawan/troupe#2133](https://github.com/gnoviawan/troupe/pull/2133): Kept relative paths relative in Troupe path normalization, merged November 2026.
+- [storytold/craft-launcher#1714](https://github.com/storytold/craft-launcher/pull/1714): Relaunch the ArtCraft Launcher when the Wayland connection is not ready yet, merged November 2026.
+- [featrs/featrs#441](https://github.com/featrs/featrs/pull/441): Merged signed zeros in featrs MostFrequent imputation counts, merged December 2026.
+- [larastan/larastan#2688](https://github.com/larastan/larastan/pull/2688): Model-property checks for the chunkById family in Larastan, merged December 2026.
+- [webadderallorg/Recordly#1408](https://github.com/webadderallorg/Recordly/pull/1408): Screen capture fix for the niri compositor in Recordly, merged December 2026.
+- [python-semver/python-semver#540](https://github.com/python-semver/python-semver/pull/540): Dropped Python 3.10 support, shipped in python-semver release 3.2.2.
+- [noctalia-dev/noctalia#5353](https://github.com/noctalia-dev/noctalia/pull/5353): Fixed stale styles in Noctalia plugin panels, merged November 2026.
+
+## Projects
+
+- [CargoTrace](https://github.com/DarulQutni-Q/CargoTrace): Multi-leg shipment tracking with status rollback, built with Laravel 12, MySQL, and Sanctum, running on a small AWS server.
+- [GardenMart](https://darulqutni.me/): Two Flutter grocery apps, seller and customer, sharing one FastAPI backend.
+- [Noctalia GitHub Contributions widget](https://github.com/DarulQutni-Q/github-contributions-desktop): Noctalia plugin that puts a full year of GitHub contributions on the desktop.
+- [SuaraHukum](https://github.com/DarulQutni-Q/Suarahukum): Legal information project by Darul Qutni.
+
+## Profiles
+
+- [GitHub](https://github.com/DarulQutni-Q): DarulQutni-Q on GitHub, open-source contributions and projects.
+- [LinkedIn](https://linkedin.com/in/darulqutni): Darul Qutni on LinkedIn.
+- [Instagram](https://instagram.com/_qutni): Darul Qutni on Instagram.
+
+## Optional
+
+- [dotfiles](https://github.com/DarulQutni-Q/dotfiles): Public dotfiles managed with chezmoi, restore takes one command.
+- [Sitemap](https://darulqutni.me/sitemap.xml): XML sitemap for darulqutni.me.
