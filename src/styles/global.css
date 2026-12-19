@@ -582,3 +582,12 @@ html{scroll-behavior:smooth}
   .reveal{opacity:1;transform:none;transition:none}
   .project-dialog[open],.project-dialog::backdrop{animation:none}
 }
+
+/* cross-page fade where supported */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:fade-out .18s ease both}
+::view-transition-new(root){animation:fade-in .22s ease both}
+@keyframes fade-out{to{opacity:0}}
+@media (prefers-reduced-motion: reduce){
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+}
