@@ -656,3 +656,8 @@ section:hover .sec-title::before{opacity:1;transform:translateY(-50%) scale(1)}
 @media (prefers-reduced-motion: reduce){
   .commit:hover .graph .dot,.heatgrid i:hover,.chip:hover img{transform:none}
 }
+.commit:hover .graph .dot{transform:scale(1.9);box-shadow:0 0 0 6px color-mix(in srgb,currentColor 16%,transparent)}
+.commit .graph .dot{color:var(--branch-oss,#c9a227)}
+.commit[data-branch="main"] .graph .dot{color:var(--ink)}
+.commit[data-branch="projects"] .graph .dot{color:var(--accent)}
+.commit[data-branch="linux"] .graph .dot{color:var(--branch-linux)}
