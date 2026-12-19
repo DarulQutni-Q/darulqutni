@@ -14,7 +14,7 @@ notes: "The helper only offered SHM formats, niri only offers DMA-BUF with modif
 llms: "Fixing Recordly portal capture on the niri compositor in webadderallorg/Recordly#1408, merged 12 December 2026."
 ---
 
-Recordly is an open-source screen recorder, and its native portal capture failed on niri, the Wayland compositor I use every day. It died with an "alloc buffers" error. My pull request, [webadderallorg/Recordly#1408](https://github.com/webadderallorg/Recordly/pull/1408), fixed it and merged on 12 December 2026.
+[Recordly](https://github.com/webadderallorg/Recordly) is an open-source screen recorder, and its native portal capture failed on [niri](https://github.com/niri-wm/niri), the Wayland compositor I use every day. It died with an "alloc buffers" error. My pull request, [webadderallorg/Recordly#1408](https://github.com/webadderallorg/Recordly/pull/1408), fixed it and merged on 12 December 2026.
 
 The mismatch was in buffer formats. Recordly's capture helper only offered SHM (shared memory) formats, while niri only offers DMA-BUF buffers with modifiers. Neither side was wrong on its own; they just had no format in common, so allocation failed before a single frame arrived.
 
