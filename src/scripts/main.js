@@ -9,6 +9,7 @@ import { initCopy } from "./copy.js";
 import { initPalette, initKeys } from "./palette.js";
 import { initScrollspy } from "./scrollspy.js";
 import { initProjectModal } from "./project-modal.js";
+import { initReveal } from "./reveal.js";
 
 // Each feature guarded on its own: one dying must not take the rest down.
 guard("theme", initTheme);
@@ -23,3 +24,4 @@ const palette = guard("palette", () => initPalette(history));
 guard("keys", () => initKeys(history, palette));
 guard("scrollspy", initScrollspy);
 guard("project-modal", initProjectModal);
+guard("reveal", initReveal);
