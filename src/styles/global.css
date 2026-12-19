@@ -632,3 +632,6 @@ html{scroll-behavior:smooth}
 .learning h3,.project .tags span,.project .details,.blog .tags span,.branch-legend,.roadmap .r-meta{
   font-family:'Inter',sans-serif;font-weight:500;letter-spacing:.02em;
 }
+.dlg-tags,.page-foot,.cv-contact,.cv-row span,.blog .date,.commit-tags,.foot-bar .right,.see-also .k{
+  font-family:'Inter',sans-serif;letter-spacing:.01em;
+}
