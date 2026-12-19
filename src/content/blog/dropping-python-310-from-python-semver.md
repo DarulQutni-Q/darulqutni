@@ -2,10 +2,10 @@
 title: "Dropping Python 3.10 from python-semver — Darul Qutni"
 headline: "Dropping Python 3.10 from python-semver"
 description: "Darul Qutni on removing Python 3.10 support from python-semver in PR #540, shipped in release 3.2.2."
-datePublished: "2026-12-20"
+datePublished: "2026-12-08"
 order: 5
 sitemapOrder: 5
-day: "20"
+day: "08"
 monthYear: "Dec 2026"
 read: "2 min read"
 excerpt: "Removing an old Python version sounds like deleting lines. The lines are the easy part. Shipped in python-semver 3.2.2."
