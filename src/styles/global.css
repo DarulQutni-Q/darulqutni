@@ -629,3 +629,6 @@ html{scroll-behavior:smooth}
 }
 .foot-col h3{font-size:13px}
 .commit-meta .status{font-size:11px}
+.learning h3,.project .tags span,.project .details,.blog .tags span,.branch-legend,.roadmap .r-meta{
+  font-family:'Inter',sans-serif;font-weight:500;letter-spacing:.02em;
+}
