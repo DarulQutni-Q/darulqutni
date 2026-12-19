@@ -596,3 +596,29 @@ html{scroll-behavior:smooth}
 .foot-links a{display:inline-flex;color:inherit;opacity:.75;transition:opacity .15s ease}
 .foot-links a:hover{opacity:1}
 .foot-links svg{width:19px;height:19px;fill:currentColor}
+
+/* intro + hover life */
+.intro{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:var(--bg,#09090b);transition:opacity .45s ease,visibility .45s}
+.intro.done{opacity:0;visibility:hidden;pointer-events:none}
+.intro-in{font-family:'JetBrains Mono',monospace;text-align:left}
+.intro-line{font-size:15px;color:var(--muted,#a1a1aa);animation:intro-up .4s ease both}
+.intro-name{font-size:44px;font-weight:700;letter-spacing:-.02em;margin-top:8px;animation:intro-up .45s .15s ease both}
+@keyframes intro-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.project{overflow:hidden}
+.project img{transition:transform .35s ease}
+.project:hover img{transform:scale(1.03)}
+.chip{transition:transform .15s ease,border-color .15s ease}
+.chip:hover{transform:translateY(-2px)}
+.commit-head{transition:background-color .15s ease,transform .15s ease}
+.commit-head:hover{transform:translateX(3px)}
+.topnav a{position:relative}
+.topnav a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:currentColor;transition:right .22s ease}
+.topnav a:hover::after{right:0}
+.avatar{transition:transform .3s ease}
+.avatar:hover{transform:rotate(-3deg) scale(1.04)}
+.socials a{transition:transform .15s ease}
+.socials a:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion: reduce){
+  .intro{display:none}
+  .project:hover img,.chip:hover,.commit-head:hover,.avatar:hover,.socials a:hover{transform:none}
+}
