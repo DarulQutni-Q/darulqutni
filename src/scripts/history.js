@@ -14,7 +14,7 @@ export function initHistory() {
   const commitList = document.getElementById("commit-list");
   if (!commits.length || !searchInput || !commitList) return null;
 
-  let expandedAll = false;
+  let expandedAll = !!document.querySelector("[data-show-all]");
   let activeFlag = null;
   let selected = null;
   const visibleCommits = () => commits.filter((c) => !c.hidden);

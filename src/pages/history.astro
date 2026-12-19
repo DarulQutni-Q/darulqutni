@@ -29,7 +29,7 @@ const highlights = history.filter((c) => c.highlight).length;
       <span><i class="lane-linux"></i>linux</span>
     </div>
 
-    <div class="commit-list" id="commit-list">
+    <div class="commit-list" id="commit-list" data-show-all>
       <svg class="graph-svg" id="graph-svg" aria-hidden="true" focusable="false"></svg>
 
       {history.map((c) => (
