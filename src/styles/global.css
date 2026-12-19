@@ -635,3 +635,24 @@ html{scroll-behavior:smooth}
 .dlg-tags,.page-foot,.cv-contact,.cv-row span,.blog .date,.commit-tags,.foot-bar .right,.see-also .k{
   font-family:'Inter',sans-serif;letter-spacing:.01em;
 }
+
+/* decorative hover, rows stay put */
+.commit-head:hover{transform:none}
+.commit .graph .dot{transition:transform .18s ease,box-shadow .18s ease}
+.commit:hover .graph .dot{transform:scale(1.45);box-shadow:0 0 0 5px color-mix(in srgb,currentColor 14%,transparent)}
+.commit{transition:background-color .18s ease}
+.commit:hover{background:color-mix(in srgb,currentColor 3%,transparent)}
+.heatgrid i,.heatgrid .cell{transition:transform .12s ease}
+.heatgrid i:hover,.heatgrid .cell:hover{transform:scale(1.5)}
+.sec-title{position:relative}
+.sec-title::before{content:"";position:absolute;left:-18px;top:50%;width:8px;height:8px;border-radius:50%;background:var(--accent-ink,#7fae8c);opacity:0;transform:translateY(-50%) scale(.4);transition:opacity .2s ease,transform .2s ease}
+section:hover .sec-title::before{opacity:1;transform:translateY(-50%) scale(1)}
+.chip img{transition:transform .2s ease}
+.chip:hover img{transform:rotate(-8deg) scale(1.12)}
+.avatar{box-shadow:0 0 0 0 transparent;transition:transform .3s ease,box-shadow .3s ease}
+.avatar:hover{box-shadow:0 0 0 6px color-mix(in srgb,currentColor 8%,transparent)}
+.blog{transition:background-color .18s ease}
+.blog:hover{background:color-mix(in srgb,currentColor 3%,transparent)}
+@media (prefers-reduced-motion: reduce){
+  .commit:hover .graph .dot,.heatgrid i:hover,.chip:hover img{transform:none}
+}
