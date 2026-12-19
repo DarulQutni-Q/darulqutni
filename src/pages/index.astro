@@ -152,7 +152,7 @@ const contributions = await getContributions();
     <p class="eyebrow">PROJECTS <span class="hint">each one has a repo or a live link</span></p>
     <div class="sec-row">
       <h2 class="sec-title">Projects</h2>
-      <a class="view-all" href="https://github.com/DarulQutni-Q?tab=repositories" target="_blank" rel="noopener">View all projects &rarr;</a>
+      <a class="view-all" href="/projects/">View all projects &rarr;</a>
     </div>
 
     <div class="project-grid">
@@ -166,13 +166,13 @@ const contributions = await getContributions();
         <h3>{p.title}</h3>
         <p>{p.desc}</p>
         <div class="tags">{p.tags.map((t) => <span>{t}</span>)}</div>
-        <div class="foot" set:html={p.footHtml} />
+        <div class="foot"><button class="details detail-btn" type="button" data-detail={JSON.stringify({ title: p.title, detail: p.detail, tags: p.tags, link: p.link, image: p.image ? p.image.src : null })}>Detail &rarr;</button></div>
       </article>
       ))}
     </div>
 
     <div class="center-btn">
-      <a class="cta" href="https://github.com/DarulQutni-Q?tab=repositories" target="_blank" rel="noopener">View all projects <span aria-hidden="true">&rsaquo;</span></a>
+      <a class="cta" href="/projects/">View all projects <span aria-hidden="true">&rsaquo;</span></a>
     </div>
   </section>
 
@@ -453,6 +453,16 @@ const contributions = await getContributions();
 
 </div>
 </main>
+
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dlg-title">
+    <button class="dlg-close" type="button" data-dlg-close aria-label="Close">&times;</button>
+    <img data-dlg-img alt="" hidden />
+    <h2 id="dlg-title" data-dlg-title></h2>
+    <p data-dlg-body></p>
+    <p class="dlg-tags" data-dlg-tags></p>
+    <a class="cta" data-dlg-link href="#" target="_blank" rel="noopener">Open repo <span aria-hidden="true">&rsaquo;</span></a>
+  </dialog>
 
 <!-- ============ command palette ============ -->
 <div class="palette-backdrop" id="palette-backdrop" role="dialog" aria-modal="true" aria-label="Jump to a section or commit">
