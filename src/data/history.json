@@ -1,5 +1,41 @@
 [
   {
+    "id": "c-bat",
+    "branch": "oss",
+    "tags": [
+      "oss"
+    ],
+    "lane": 2,
+    "highlight": true,
+    "merge": false,
+    "ref": "#4339",
+    "branchLabel": "oss",
+    "date": "26 Dec 2026",
+    "statusClass": "merged",
+    "status": "MERGED",
+    "title": "Highlight go code fences in Markdown",
+    "sub": "Merged into sharkdp/bat, 26 Dec 2026.",
+    "detailHtml": "          <p>Only golang fences were highlighted in Markdown, go ones stayed plain. Added the alias like rust|rs, plus a regression test the maintainer asked for.</p>\n          <div class=\"diff\"><div class=\"add\">+ status: merged 26 Dec 2026</div></div>\n          <p class=\"links\"><a href=\"https://github.com/sharkdp/bat/pull/4339\" target=\"_blank\" rel=\"noopener\">github.com/sharkdp/bat/pull/4339</a></p>"
+  },
+  {
+    "id": "c-neovim",
+    "branch": "oss",
+    "tags": [
+      "oss"
+    ],
+    "lane": 2,
+    "highlight": true,
+    "merge": false,
+    "ref": "#43471",
+    "branchLabel": "oss",
+    "date": "26 Dec 2026",
+    "statusClass": "merged",
+    "status": "MERGED",
+    "title": "fix(ftplugin): markdown section motions in Visual mode",
+    "sub": "Merged into neovim/neovim, 26 Dec 2026.",
+    "detailHtml": "          <p>Markdown ]] and [[ were normal-mode only, so Visual mode fell back to a regex that matched comments inside code blocks. Mapped them in Visual mode too.</p>\n          <div class=\"diff\"><div class=\"add\">+ status: merged 26 Dec 2026</div></div>\n          <p class=\"links\"><a href=\"https://github.com/neovim/neovim/pull/43471\" target=\"_blank\" rel=\"noopener\">github.com/neovim/neovim/pull/43471</a></p>"
+  },
+  {
     "id": "c-dockercli",
     "branch": "oss",
     "tags": [
