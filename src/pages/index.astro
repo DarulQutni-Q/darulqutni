@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import history from "../data/history.json";
+import StatusPill from "../components/StatusPill.astro";
 import projects from "../data/projects.json";
 import tech from "../data/tech.json";
 import seo from "../data/seo.json";
@@ -223,7 +224,7 @@ const contributions = await getContributions();
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">{c.ref}</span><span>{c.branchLabel}</span><span>{c.date}</span><span class={`status ${c.statusClass}`}>{c.status}</span></span>
+            <span class="commit-meta"><span class="ref">{c.ref}</span><span>{c.branchLabel}</span><span>{c.date}</span><StatusPill status={c.status} statusClass={c.statusClass} /></span>
             <span class="commit-title">{c.title}</span>
             <span class="commit-sub">{c.sub}</span>
             <span class="commit-tags">{c.tags.map((t) => <span data-tag={t}>--{t}</span>)}</span>

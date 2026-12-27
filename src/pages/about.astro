@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import StatusPill from "../components/StatusPill.astro";
 ---
 <Base title="About — Darul Qutni" description="About Darul Qutni: changelog, roadmap, known bugs, and FAQ." canonical="https://darulqutni.me/about/">
   <section class="page-head">
@@ -59,7 +60,7 @@ import Base from "../layouts/Base.astro";
 
   <section id="roadmap">
     <h2 class="sec-title">Roadmap</h2>
-    <div class="roadmap-note"><b>UNMERGED</b> - this branch is not merged yet, so what follows can still change.</div>
+    <div class="roadmap-note"><StatusPill status="Unmerged" statusClass="draft" /> - this branch is not merged yet, so what follows can still change.</div>
     <ul class="roadmap">
       <li>
         <span class="graph"><span class="dot"></span></span>
