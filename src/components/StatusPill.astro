@@ -1,0 +1,14 @@
+---
+import mergeIcon from "@primer/octicons/build/svg/git-merge-16.svg?raw";
+import openIcon from "@primer/octicons/build/svg/git-pull-request-16.svg?raw";
+import draftIcon from "@primer/octicons/build/svg/git-pull-request-draft-16.svg?raw";
+
+interface Props {
+  status: string;
+  statusClass: string;
+}
+const { status, statusClass } = Astro.props;
+const icon = statusClass === "merged" ? mergeIcon : statusClass === "open" ? openIcon : draftIcon;
+const label = statusClass === "merged" ? "Merged" : statusClass === "open" ? "Open" : status;
+---
+<span class={`status-pill ${statusClass}`}><Fragment set:html={icon} />{label}</span>

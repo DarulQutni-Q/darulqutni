@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import history from "../data/history.json";
+import StatusPill from "../components/StatusPill.astro";
 const highlights = history.filter((c) => c.highlight).length;
 ---
 <Base title="History — Darul Qutni" description="Git-log style history of Darul Qutni: coursework, projects, and open-source commits." canonical="https://darulqutni.me/history/">
@@ -37,7 +38,7 @@ const highlights = history.filter((c) => c.highlight).length;
         <button class="commit-head" type="button" aria-expanded="false">
           <span class="graph"><span class="dot"></span></span>
           <span>
-            <span class="commit-meta"><span class="ref">{c.ref}</span><span>{c.branchLabel}</span><span>{c.date}</span><span class={`status ${c.statusClass}`}>{c.status}</span></span>
+            <span class="commit-meta"><span class="ref">{c.ref}</span><span>{c.branchLabel}</span><span>{c.date}</span><StatusPill status={c.status} statusClass={c.statusClass} /></span>
             <span class="commit-title">{c.title}</span>
             <span class="commit-sub">{c.sub}</span>
             <span class="commit-tags">{c.tags.map((t) => <span data-tag={t}>--{t}</span>)}</span>
