@@ -1,5 +1,27 @@
 [
   {
+    "title": "ClearGround",
+    "desc": "Satellite disaster triage for ForgeHacks, built with a team across four countries. I owned the FastAPI backend and deployment on an Azure VM.",
+    "tags": [
+      "FastAPI",
+      "Docker",
+      "Azure",
+      "ONNX"
+    ],
+    "image": {
+      "class": "shot-img",
+      "src": "/assets/clearground-dashboard.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "ClearGround dashboard: Thessaly flood analysis with before and after satellite views"
+    },
+    "shotHtml": null,
+    "footHtml": null,
+    "detail": "ClearGround turns Sentinel-2 satellite imagery into a priority triage brief after floods and wildfires: spectral indices find the damage, an INT8 land-cover model says what was hit. Built for ForgeHacks with teammates in India, Greece, and Costa Rica. My part was the backend and deployment: FastAPI serving /health, /presets, /predict and /chat, ONNX inference, Docker and Caddy on an Azure VM, live at api.daerul.tech. Submitted to Devpost in December 2026.",
+    "link": "https://github.com/ClearGround-Forge/ClearGround",
+    "live": "https://clearground-forge.github.io/clearground-live/"
+  },
+  {
     "title": "CargoTrace",
     "desc": "Web Programming 2 final project. Multi-leg shipment tracking with status rollback. Laravel 12 + MySQL, running on a small AWS server.",
     "tags": [
