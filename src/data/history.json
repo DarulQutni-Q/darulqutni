@@ -13,11 +13,11 @@
     "ref": "ForgeHacks",
     "branchLabel": "projects",
     "date": "28 Dec 2026",
-    "statusClass": "live",
+    "statusClass": "submitted",
     "status": "SUBMITTED",
     "title": "feat: ClearGround, satellite disaster triage",
     "sub": "ForgeHacks team project. I owned the FastAPI backend and deployment on an Azure VM.",
-    "detailHtml": "          <p>Sentinel-2 imagery in, priority triage brief out, for floods and wildfires. Team across four countries, my part was backend and deployment: FastAPI, ONNX inference, Docker and Caddy on an Azure VM.</p>\n          <div class=\"diff\">\n            <div class=\"add\">+ live API at api.daerul.tech</div>\n            <div class=\"add\">+ submitted to Devpost 28 Dec 2026</div>\n          </div>\n          <p class=\"links\"><a href=\"https://github.com/ClearGround-Forge/ClearGround\" target=\"_blank\" rel=\"noopener\">github.com/ClearGround-Forge/ClearGround</a> · <a href=\"https://clearground-forge.github.io/clearground-live/\" target=\"_blank\" rel=\"noopener\">live dashboard</a></p>"
+    "detailHtml": "          <p>Sentinel-2 imagery in, priority triage brief out, for floods and wildfires. Team across four countries, my part was backend and deployment: FastAPI, ONNX inference, Docker and Caddy on an Azure VM.</p>\n          <div class=\"diff\">\n            <div class=\"add\">+ live API at api.daerul.tech</div>\n            <div class=\"add\">+ submitted to Devpost 28 Dec 2026</div>\n          </div>\n          <p class=\"links\"><a href=\"https://github.com/ClearGround-Forge/ClearGround\" target=\"_blank\" rel=\"noopener\">github.com/ClearGround-Forge/ClearGround</a></p>"
   },
   {
     "id": "c-bat",
