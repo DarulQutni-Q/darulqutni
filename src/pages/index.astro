@@ -165,7 +165,7 @@ const contributions = await getContributions();
     </div>
 
     <div class="project-grid">
-      {projects.map((p) => (
+      {projects.filter((p) => p.title !== "CargoTrace").slice(0, 4).map((p) => (
       <article class="project">
         {p.image ? (
         <img class={p.image.class} src={p.image.src} width={p.image.width} height={p.image.height} decoding="async" alt={p.image.alt} loading="lazy" />
