@@ -3,7 +3,10 @@ import snapshot from "../data/contributions-snapshot.json";
 // Real contribution data, fetched at build time from the public GitHub
 // contributions fragment (no token needed). If the fetch fails, fall back
 // to the committed snapshot and keep its date on the label.
-const YEARS = ["2026", "2025"];
+const currentYear = Number(
+  new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Jakarta" }).format(new Date()),
+);
+const YEARS = [String(currentYear), String(currentYear - 1)];
 
 async function fetchYear(year: string) {
   const res = await fetch(

@@ -29,5 +29,5 @@ export function initActivity() {
       renderYear(btn.getAttribute("data-year"));
     });
   });
-  renderYear("2026");
+  renderYear(Object.keys(data.years).sort().reverse()[0]);
 }

@@ -11,6 +11,9 @@ import { getContributions } from "../lib/contributions";
 const posts = (await getCollection("blog")).sort((a, b) => a.data.order - b.data.order).slice(0, 4);
 const highlights = history.filter((c) => c.highlight).length;
 const contributions = await getContributions();
+const activityYears = Object.keys(contributions.years).sort().reverse();
+const defaultYear = activityYears[0];
+const currentYear = new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Jakarta" }).format(new Date());
 ---
 <!doctype html>
 <html lang="en" data-theme="system">
@@ -267,8 +270,9 @@ const contributions = await getContributions();
     <div class="sec-row">
       <h2 class="sec-title">GitHub Activity</h2>
       <div class="year-tabs" role="group" aria-label="Activity year">
-        <button type="button" data-year="2026" aria-pressed="true">2026</button>
-        <button type="button" data-year="2025" aria-pressed="false">2025</button>
+        {activityYears.map((year) => (
+        <button type="button" data-year={year} aria-pressed={year === defaultYear ? "true" : "false"}>{year}</button>
+        ))}
       </div>
     </div>
 
@@ -277,9 +281,9 @@ const contributions = await getContributions();
         <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
         <span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
       </div>
-      <div class="heatgrid" id="heatgrid" role="img" aria-label="2026 contribution graph"></div>
+      <div class="heatgrid" id="heatgrid" role="img" aria-label={`${defaultYear} contribution graph`}></div>
       <div class="cap">
-        <span id="activity-count">{contributions.years["2026"].total} contributions in 2026</span>
+        <span id="activity-count">{contributions.years[defaultYear].total} contributions in {defaultYear}</span>
         <span class="asof">snapshot · {contributions.asOf}</span>
       </div>
     </div>
@@ -336,7 +340,7 @@ const contributions = await getContributions();
     </div>
 
     <div class="foot-bar">
-      <span>&copy; 2026 Designed &amp; Developed by <b>Darul Qutni</b></span>
+      <span>&copy; {currentYear} Designed &amp; Developed by <b>Darul Qutni</b></span>
       <span class="right">
         <a href="https://darulqutni.me/">darulqutni.me</a>
         <a href="#top">back to top &uarr;</a>
